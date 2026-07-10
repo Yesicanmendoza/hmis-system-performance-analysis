@@ -1,0 +1,15 @@
+ProjectID,ProjectName,Provider,ProjectType,ProjectTypeDesc,BedCapacity
+1000,Bridge Housing Partners - Emergency Shelter,Bridge Housing Partners,ES,Emergency Shelter,10
+1001,Bridge Housing Partners - Other Permanent Housing,Bridge Housing Partners,PH,Other Permanent Housing,20
+1002,Sac Community Shelter - Transitional Housing,Sac Community Shelter,TH,Transitional Housing,15
+1003,New Pathways Inc - Emergency Shelter,New Pathways Inc,ES,Emergency Shelter,40
+1004,New Pathways Inc - Other Permanent Housing,New Pathways Inc,PH,Other Permanent Housing,30
+1005,Valley Veterans Services - Street Outreach,Valley Veterans Services,SO,Street Outreach,25
+1006,Family Promise Sacramento - Emergency Shelter,Family Promise Sacramento,ES,Emergency Shelter,10
+1007,Sunrise Outreach Team - Transitional Housing,Sunrise Outreach Team,TH,Transitional Housing,30
+1008,Capitol Housing Collaborative - Emergency Shelter,Capitol Housing Collaborative,ES,Emergency Shelter,30
+1009,Capitol Housing Collaborative - Transitional Housing,Capitol Housing Collaborative,TH,Transitional Housing,40
+1010,River City Recovery Homes - Other Permanent Housing,River City Recovery Homes,PH,Other Permanent Housing,30
+1011,River City Recovery Homes - Permanent Supportive Housing,River City Recovery Homes,PSH,Permanent Supportive Housing,15
+1012,Second Chance Sacramento - Street Outreach,Second Chance Sacramento,SO,Street Outreach,20
+1013,United Roots Housing - Transitional Housing,United Roots Housing,TH,Transitional Housing,40

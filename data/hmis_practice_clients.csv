@@ -1,0 +1,2626 @@
+ClientID,DOB,Gender,RaceEthnicity,VeteranStatus,DisablingCondition
+C00001,1979-07-11,"Man (Boy, if child)",White,Yes,No
+C00002,1966-05-05,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00003,1997-04-25,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00004,2002-06-04,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00005,1971-02-13,"Woman (Girl, if child)","Black, African American, or African",Yes,No
+C00006,1990-02-12,"Man (Boy, if child)",White,No,No
+C00007,1976-06-20,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00008,2007-05-26,"Woman (Girl, if child)",Multi-Racial,No,No
+C00009,1990-01-24,"Man (Boy, if child)",White,No,Yes
+C00010,1993-08-18,"Man (Boy, if child)",White,Yes,No
+C00011,1973-02-13,"Woman (Girl, if child)",White,No,Yes
+C00012,1975-02-18,"Woman (Girl, if child)",White,Yes,Yes
+C00013,1976-05-27,"Woman (Girl, if child)",White,No,No
+C00014,1984-11-20,"Woman (Girl, if child)","Black, African American, or African",Yes,Yes
+C00015,1962-06-19,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00016,1980-04-23,"Woman (Girl, if child)",Asian or Asian American,No,No
+C00017,1990-02-02,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00018,2003-11-08,"Man (Boy, if child)","Black, African American, or African",No,No
+C00019,2008-05-03,"Woman (Girl, if child)",White,No,Yes
+C00020,1944-04-28,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00021,2005-02-13,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00022,2003-05-15,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00023,2000-11-27,"Woman (Girl, if child)",White,No,No
+C00024,1977-06-06,"Woman (Girl, if child)",White,No,Yes
+C00025,1978-06-12,"Woman (Girl, if child)",White,No,No
+C00026,2003-04-22,"Woman (Girl, if child)",White,No,Yes
+C00027,1994-05-23,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,No
+C00028,1980-11-21,"Man (Boy, if child)",Multi-Racial,No,No
+C00029,1981-02-20,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C00030,1984-11-06,"Woman (Girl, if child)","Black, African American, or African",Yes,Yes
+C00031,1986-09-24,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00032,2007-04-06,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00033,1979-08-13,"Woman (Girl, if child)",White,No,Client doesn't know
+C00034,1943-05-21,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00035,1989-12-18,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",Yes,Client doesn't know
+C00036,2012-04-22,"Woman (Girl, if child)",White,Yes,No
+C00037,1983-06-27,"Man (Boy, if child)",White,No,Yes
+C00038,1988-01-08,"Woman (Girl, if child)",Multi-Racial,No,No
+C00039,2006-01-26,"Man (Boy, if child)",White,No,No
+C00040,1968-06-13,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00041,1999-05-03,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00042,1986-04-19,"Woman (Girl, if child)",White,No,Yes
+C00043,1954-12-11,"Man (Boy, if child)","Black, African American, or African",Yes,Yes
+C00044,2017-04-21,"Man (Boy, if child)",White,No,No
+C00045,1994-08-13,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C00046,1982-11-15,"Woman (Girl, if child)",White,No,Yes
+C00047,1962-03-09,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00048,1999-03-08,Non-Binary,Asian or Asian American,No,No
+C00049,2006-12-18,"Man (Boy, if child)",White,No,Yes
+C00050,1985-09-09,"Woman (Girl, if child)",White,No,No
+C00051,1993-12-19,"Man (Boy, if child)",Multi-Racial,No,No
+C00052,1981-07-19,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C00053,1977-07-12,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,No,No
+C00054,1961-04-05,"Woman (Girl, if child)",White,No,Yes
+C00055,1987-09-16,"Man (Boy, if child)","Black, African American, or African",No,No
+C00056,1995-02-25,"Man (Boy, if child)",Asian or Asian American,No,No
+C00057,1988-01-28,"Man (Boy, if child)","Black, African American, or African",No,No
+C00058,1981-02-05,"Man (Boy, if child)","Black, African American, or African",No,No
+C00059,1976-11-06,"Man (Boy, if child)",Multi-Racial,No,No
+C00060,1976-11-14,"Man (Boy, if child)",White,No,No
+C00061,1987-10-03,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00062,1984-07-13,"Woman (Girl, if child)",White,No,
+C00063,1999-10-15,"Woman (Girl, if child)","Black, African American, or African",No,
+C00064,1989-09-09,"Woman (Girl, if child)",Multi-Racial,No,No
+C00065,1996-09-28,"Woman (Girl, if child)",White,No,Yes
+C00066,2009-01-22,"Woman (Girl, if child)",White,No,No
+C00067,1991-12-04,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C00068,1961-11-18,"Man (Boy, if child)","Black, African American, or African",Yes,Yes
+C00069,1981-05-25,Transgender,White,No,No
+C00070,1966-11-11,"Woman (Girl, if child)",Multi-Racial,No,
+C00071,1981-02-10,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00072,1988-07-06,"Woman (Girl, if child)",White,No,No
+C00073,1993-08-01,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00074,2000-12-24,"Man (Boy, if child)","Black, African American, or African",Yes,Yes
+C00075,2002-05-17,"Woman (Girl, if child)",Multi-Racial,No,No
+C00076,1981-03-17,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00077,1983-02-28,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00078,1989-11-10,"Man (Boy, if child)",White,No,Yes
+C00079,1983-11-17,"Woman (Girl, if child)",Multi-Racial,No,No
+C00080,1960-10-07,"Man (Boy, if child)",White,No,Yes
+C00081,1984-03-12,"Woman (Girl, if child)",White,No,Yes
+C00082,1992-03-18,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00083,1997-09-01,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00084,1950-10-11,"Man (Boy, if child)",White,No,No
+C00085,1983-08-01,"Man (Boy, if child)",Multi-Racial,No,No
+C00086,1963-02-12,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00087,1989-05-08,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00088,1982-01-08,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00089,1974-10-03,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00090,1992-02-24,"Man (Boy, if child)",White,Yes,No
+C00091,1997-08-27,"Woman (Girl, if child)",Asian or Asian American,Yes,No
+C00092,2006-02-25,"Man (Boy, if child)",White,No,Yes
+C00093,1977-09-25,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00094,1987-03-05,"Man (Boy, if child)",White,No,No
+C00095,2013-11-16,"Man (Boy, if child)",White,Yes,Yes
+C00096,1985-09-06,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00097,1957-05-17,"Woman (Girl, if child)",White,No,No
+C00098,1968-10-14,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00099,1995-04-18,"Man (Boy, if child)",White,No,Yes
+C00100,1998-12-23,"Man (Boy, if child)","Black, African American, or African",No,Client doesn't know
+C00101,1977-04-23,"Man (Boy, if child)",Multi-Racial,No,No
+C00102,1986-05-13,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00103,1979-11-21,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C00104,2001-06-15,"Woman (Girl, if child)",White,No,Yes
+C00105,1998-09-15,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00106,1977-02-08,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00107,1996-04-03,"Woman (Girl, if child)",Asian or Asian American,Yes,No
+C00108,2007-06-01,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00109,1993-10-18,"Woman (Girl, if child)",Asian or Asian American,No,No
+C00110,1979-04-19,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00111,1975-04-01,"Woman (Girl, if child)",White,No,No
+C00112,1987-02-23,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00113,1974-11-02,"Man (Boy, if child)",White,No,No
+C00114,1978-04-03,"Woman (Girl, if child)",White,No,No
+C00115,2004-01-28,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",Yes,No
+C00116,1944-06-03,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00117,2002-09-08,Non-Binary,White,No,No
+C00118,2023-05-22,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00119,2009-08-07,"Woman (Girl, if child)",Multi-Racial,No,No
+C00120,1960-09-05,"Man (Boy, if child)",White,No,Yes
+C00121,1980-12-19,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00122,2009-10-16,"Man (Boy, if child)","Black, African American, or African",No,No
+C00123,1976-04-26,"Woman (Girl, if child)",White,No,Yes
+C00124,1989-08-26,"Man (Boy, if child)",White,No,No
+C00125,1993-07-07,"Man (Boy, if child)",Multi-Racial,No,No
+C00126,2005-02-04,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00127,1984-11-14,"Man (Boy, if child)",Asian or Asian American,No,No
+C00128,1971-06-14,"Man (Boy, if child)",White,No,No
+C00129,1976-07-15,"Man (Boy, if child)",White,No,No
+C00130,2008-12-02,"Woman (Girl, if child)",White,No,No
+C00131,1976-11-21,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00132,2017-11-04,"Woman (Girl, if child)",Multi-Racial,No,No
+C00133,1980-01-13,"Man (Boy, if child)",White,No,Yes
+C00134,1993-12-11,"Woman (Girl, if child)",Asian or Asian American,No,No
+C00135,1993-02-08,"Woman (Girl, if child)",White,No,Yes
+C00136,1990-04-07,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00137,1987-09-15,"Man (Boy, if child)",White,No,No
+C00138,1986-03-14,"Man (Boy, if child)",Multi-Racial,Data not collected,No
+C00139,1987-03-09,"Woman (Girl, if child)","Black, African American, or African",Yes,No
+C00140,1969-08-08,"Man (Boy, if child)",White,No,Yes
+C00141,1971-02-15,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C00142,1985-09-04,"Man (Boy, if child)","Black, African American, or African",No,No
+C00143,1968-01-21,"Man (Boy, if child)","Black, African American, or African",No,No
+C00144,2002-09-27,"Woman (Girl, if child)",White,No,Yes
+C00145,1996-01-03,"Man (Boy, if child)",White,No,No
+C00146,1954-04-06,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,No,No
+C00147,1974-07-16,Transgender,"American Indian, Alaska Native, or Indigenous",No,No
+C00148,1997-08-07,Non-Binary,"American Indian, Alaska Native, or Indigenous",No,No
+C00149,1968-07-02,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C00150,1973-03-13,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00151,1991-01-13,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C00152,1991-05-26,"Woman (Girl, if child)",White,No,Yes
+C00153,1985-08-10,"Man (Boy, if child)",Asian or Asian American,Yes,Yes
+C00154,1996-07-23,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00155,1985-12-26,"Man (Boy, if child)",White,No,No
+C00156,1989-09-22,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00157,1995-12-16,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C00158,1967-03-07,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C00159,2018-05-07,"Woman (Girl, if child)",White,No,No
+C00160,2007-01-19,Questioning,Multi-Racial,No,No
+C00161,1986-12-18,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00162,1981-01-24,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C00163,1967-06-02,"Woman (Girl, if child)",White,No,Yes
+C00164,1997-01-19,"Woman (Girl, if child)",White,No,Yes
+C00165,1990-08-17,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C00166,1991-09-06,"Woman (Girl, if child)",White,No,Client doesn't know
+C00167,1975-01-17,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00168,1988-02-28,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00169,2006-03-03,"Woman (Girl, if child)",White,No,Yes
+C00170,2000-10-03,"Woman (Girl, if child)",White,No,Yes
+C00171,1965-11-28,"Man (Boy, if child)",White,No,Yes
+C00172,1983-04-13,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C00173,1971-02-19,"Man (Boy, if child)",White,No,No
+C00174,1992-04-19,"Man (Boy, if child)",Asian or Asian American,Yes,No
+C00175,1996-10-02,"Woman (Girl, if child)",Multi-Racial,No,No
+C00176,1987-10-03,"Man (Boy, if child)",White,No,No
+C00177,1997-07-22,"Man (Boy, if child)",Multi-Racial,No,No
+C00178,1960-10-19,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C00179,2008-09-11,Non-Binary,White,No,No
+C00180,1975-05-07,Transgender,"American Indian, Alaska Native, or Indigenous",No,Yes
+C00181,1999-11-23,"Man (Boy, if child)","Black, African American, or African",No,No
+C00182,1999-06-08,Transgender,White,No,No
+C00183,1982-05-13,"Woman (Girl, if child)",White,Yes,No
+C00184,1979-03-22,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00185,1989-11-10,"Man (Boy, if child)","Black, African American, or African",No,No
+C00186,2010-08-11,"Man (Boy, if child)",White,No,No
+C00187,1970-02-01,Non-Binary,Multi-Racial,No,No
+C00188,1977-08-20,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C00189,1992-10-04,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00190,1988-02-18,"Man (Boy, if child)","Black, African American, or African",No,No
+C00191,1996-04-17,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00192,1995-05-05,"Man (Boy, if child)","Black, African American, or African",No,No
+C00193,1981-06-03,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00194,1969-04-12,"Woman (Girl, if child)",White,No,No
+C00195,1998-05-06,"Woman (Girl, if child)",White,Data not collected,Yes
+C00196,1996-08-27,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00197,2005-09-23,"Woman (Girl, if child)",White,Yes,Yes
+C00198,1980-05-20,"Woman (Girl, if child)",Asian or Asian American,No,No
+C00199,1942-11-17,"Woman (Girl, if child)","Black, African American, or African",Yes,No
+C00200,1983-01-22,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00201,1966-09-10,"Woman (Girl, if child)",White,No,No
+C00202,1968-11-04,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00203,1991-03-09,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00204,2001-02-04,"Man (Boy, if child)","Black, African American, or African",No,No
+C00205,1989-12-18,"Man (Boy, if child)",White,No,No
+C00206,1981-03-09,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00207,1994-05-20,"Man (Boy, if child)",Asian or Asian American,No,No
+C00208,1994-04-23,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00209,1993-06-07,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00210,1995-11-21,"Man (Boy, if child)","Black, African American, or African",No,No
+C00211,1987-05-17,"Man (Boy, if child)","Black, African American, or African",No,No
+C00212,1982-08-09,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00213,1999-01-03,"Man (Boy, if child)",Multi-Racial,No,No
+C00214,1981-11-14,"Man (Boy, if child)",White,No,No
+C00215,1979-05-02,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00216,1986-01-11,"Man (Boy, if child)",Multi-Racial,No,No
+C00217,1998-03-21,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00218,1993-05-06,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00219,2008-12-15,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00220,2013-09-23,"Man (Boy, if child)","Black, African American, or African",No,No
+C00221,1941-07-18,Non-Binary,Multi-Racial,No,No
+C00222,1988-01-04,"Man (Boy, if child)","Black, African American, or African",No,No
+C00223,1964-02-23,"Woman (Girl, if child)","Black, African American, or African",No,
+C00224,1984-03-18,"Man (Boy, if child)",Multi-Racial,No,No
+C00225,2009-01-27,"Man (Boy, if child)","Black, African American, or African",No,No
+C00226,1990-06-19,"Woman (Girl, if child)",White,No,No
+C00227,2003-09-05,"Man (Boy, if child)",Asian or Asian American,No,No
+C00228,1992-07-05,"Man (Boy, if child)","Black, African American, or African",No,Client doesn't know
+C00229,1995-01-10,"Woman (Girl, if child)",White,Yes,No
+C00230,1971-06-26,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00231,1984-01-12,"Man (Boy, if child)",White,No,No
+C00232,1966-04-22,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00233,1981-04-22,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00234,1994-02-12,"Woman (Girl, if child)",White,No,No
+C00235,1978-09-28,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00236,2012-07-20,"Man (Boy, if child)",White,No,No
+C00237,1997-12-05,"Man (Boy, if child)",White,Yes,No
+C00238,2004-04-28,"Woman (Girl, if child)",White,No,No
+C00239,2018-03-26,"Man (Boy, if child)","Black, African American, or African",Data not collected,No
+C00240,1983-03-14,"Woman (Girl, if child)","Black, African American, or African",Yes,No
+C00241,1980-01-06,"Man (Boy, if child)","Black, African American, or African",No,No
+C00242,2002-12-11,"Man (Boy, if child)","Black, African American, or African",No,No
+C00243,1976-07-26,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00244,1977-11-28,"Man (Boy, if child)",Multi-Racial,No,No
+C00245,2005-12-26,"Man (Boy, if child)",White,No,No
+C00246,2002-04-09,"Man (Boy, if child)","Black, African American, or African",No,No
+C00247,1985-03-26,"Woman (Girl, if child)",White,No,Yes
+C00248,1989-12-04,"Man (Boy, if child)",Multi-Racial,No,No
+C00249,1996-07-28,"Man (Boy, if child)",White,No,Yes
+C00250,1992-01-28,"Woman (Girl, if child)",Multi-Racial,No,No
+C00251,1996-08-08,Non-Binary,Multi-Racial,No,Yes
+C00252,1975-04-27,"Man (Boy, if child)",Multi-Racial,No,Client doesn't know
+C00253,2026-08-12,"Man (Boy, if child)","Black, African American, or African",No,No
+C00254,1984-05-27,"Man (Boy, if child)",White,No,No
+C00255,1979-04-08,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00256,1968-01-22,"Man (Boy, if child)",White,No,No
+C00257,1982-04-13,"Man (Boy, if child)","Black, African American, or African",No,No
+C00258,1971-06-09,"Man (Boy, if child)",White,No,No
+C00259,1975-02-25,"Man (Boy, if child)","Black, African American, or African",No,
+C00260,1977-05-12,"Woman (Girl, if child)",White,No,Yes
+C00261,1990-11-17,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00262,1995-07-22,"Woman (Girl, if child)",White,No,No
+C00263,1966-09-11,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00264,1992-01-04,"Man (Boy, if child)",White,No,Yes
+C00265,1989-05-06,"Man (Boy, if child)","Black, African American, or African",No,No
+C00266,1969-10-09,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00267,1972-01-04,"Man (Boy, if child)",White,No,No
+C00268,1980-10-14,Transgender,Multi-Racial,No,Yes
+C00269,1970-06-24,"Man (Boy, if child)","Black, African American, or African",No,No
+C00270,1986-06-14,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00271,1969-10-17,"Woman (Girl, if child)","Black, African American, or African",Yes,Client doesn't know
+C00272,1980-02-13,"Man (Boy, if child)",Multi-Racial,No,No
+C00273,2005-10-07,"Man (Boy, if child)",White,No,Yes
+C00274,1983-05-02,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00275,1985-12-14,"Woman (Girl, if child)",White,No,No
+C00276,1991-01-17,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00277,2004-09-22,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00278,1981-12-24,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C00279,1984-12-22,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00280,1963-04-12,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00281,1980-07-03,"Woman (Girl, if child)",White,No,No
+C00282,1977-11-11,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00283,1991-10-11,"Woman (Girl, if child)",White,No,Yes
+C00284,1988-11-28,"Man (Boy, if child)",White,No,Yes
+C00285,1963-02-24,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00286,1994-05-17,"Woman (Girl, if child)",White,No,Yes
+C00287,1962-05-22,"Man (Boy, if child)",White,No,Yes
+C00288,1987-07-11,"Woman (Girl, if child)","Black, African American, or African",Yes,Yes
+C00289,1991-07-23,"Woman (Girl, if child)",Asian or Asian American,No,No
+C00290,1995-05-18,"Man (Boy, if child)",White,No,Yes
+C00291,2002-03-07,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00292,1973-07-22,Questioning,"American Indian, Alaska Native, or Indigenous",No,No
+C00293,1978-07-22,"Woman (Girl, if child)",Asian or Asian American,No,No
+C00294,1963-12-06,"Woman (Girl, if child)",White,No,No
+C00295,1978-10-19,"Woman (Girl, if child)","Black, African American, or African",Yes,No
+C00296,1990-05-13,"Woman (Girl, if child)",White,Yes,Yes
+C00297,1977-09-27,Non-Binary,White,Yes,Yes
+C00298,1970-01-10,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",Data not collected,Yes
+C00299,1989-05-07,"Man (Boy, if child)",White,No,Yes
+C00300,2000-07-26,"Man (Boy, if child)",White,No,Yes
+C00301,1971-10-20,"Woman (Girl, if child)","Black, African American, or African",No,Client doesn't know
+C00302,1994-11-11,"Woman (Girl, if child)",White,No,Yes
+C00303,2001-08-15,"Man (Boy, if child)",White,No,No
+C00304,1993-08-22,Questioning,White,No,No
+C00305,2001-04-17,"Man (Boy, if child)","Black, African American, or African",No,No
+C00306,1987-08-26,"Man (Boy, if child)",Multi-Racial,No,No
+C00307,1993-12-06,Transgender,"American Indian, Alaska Native, or Indigenous",No,Yes
+C00308,2001-11-03,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C00309,1993-05-17,Questioning,"American Indian, Alaska Native, or Indigenous",Yes,Yes
+C00310,2012-11-21,"Man (Boy, if child)","Black, African American, or African",No,
+C00311,1990-10-11,"Man (Boy, if child)",White,No,Yes
+C00312,2002-02-27,"Man (Boy, if child)",White,No,Yes
+C00313,1958-04-22,"Man (Boy, if child)","Black, African American, or African",No,No
+C00314,2016-05-08,"Woman (Girl, if child)",White,No,No
+C00315,2001-04-05,Questioning,"Black, African American, or African",No,No
+C00316,1971-01-02,Questioning,Multi-Racial,No,Yes
+C00317,1996-04-16,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00318,1980-10-28,"Woman (Girl, if child)",White,No,No
+C00319,1977-02-15,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00320,1997-07-21,"Man (Boy, if child)",White,No,No
+C00321,1970-10-07,"Man (Boy, if child)",Multi-Racial,No,Client doesn't know
+C00322,1966-12-23,"Man (Boy, if child)","Black, African American, or African",No,No
+C00323,1984-07-16,"Man (Boy, if child)",Multi-Racial,No,No
+C00324,1992-07-08,"Woman (Girl, if child)",White,No,Yes
+C00325,1983-03-21,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,Yes,No
+C00326,1985-12-01,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00327,1985-02-25,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C00328,1989-07-08,"Woman (Girl, if child)",White,No,No
+C00329,2003-03-26,"Woman (Girl, if child)",White,No,Yes
+C00330,1972-12-17,"Woman (Girl, if child)",White,No,Yes
+C00331,2013-08-02,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",Yes,No
+C00332,1977-09-08,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00333,1977-02-15,"Man (Boy, if child)","Black, African American, or African",Data not collected,No
+C00334,1998-03-26,"Man (Boy, if child)",White,No,No
+C00335,2005-08-22,"Man (Boy, if child)",White,No,No
+C00336,1990-09-18,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00337,2002-10-11,"Woman (Girl, if child)",Multi-Racial,No,No
+C00338,2002-08-20,"Man (Boy, if child)","Black, African American, or African",Yes,Yes
+C00339,1992-12-17,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00340,2020-07-27,"Man (Boy, if child)",White,No,Yes
+C00341,2010-09-15,"Man (Boy, if child)",White,No,No
+C00342,1993-03-24,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00343,1993-08-15,"Man (Boy, if child)",Multi-Racial,No,No
+C00344,1987-05-25,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00345,1978-04-27,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C00346,1982-11-09,"Man (Boy, if child)","Black, African American, or African",No,No
+C00347,1975-09-16,"Man (Boy, if child)",White,No,No
+C00348,1987-11-08,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C00349,1983-05-15,"Man (Boy, if child)",Multi-Racial,Yes,No
+C00350,1979-02-23,"Man (Boy, if child)","Black, African American, or African",No,No
+C00351,2018-05-08,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00352,1978-05-11,"Woman (Girl, if child)",White,No,No
+C00353,1984-06-18,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00354,1985-02-05,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00355,1985-03-08,"Man (Boy, if child)",White,No,No
+C00356,2020-07-23,"Man (Boy, if child)",Multi-Racial,No,No
+C00357,2003-03-23,"Man (Boy, if child)",Multi-Racial,No,Client doesn't know
+C00358,1986-04-03,"Man (Boy, if child)",White,No,No
+C00359,2001-07-14,"Woman (Girl, if child)",White,No,Yes
+C00360,1995-06-18,"Woman (Girl, if child)",Multi-Racial,Data not collected,Yes
+C00361,2012-08-14,"Woman (Girl, if child)",White,No,No
+C00362,2005-01-07,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00363,2005-07-13,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00364,1977-10-23,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C00365,1995-01-28,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00366,2008-10-13,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C00367,1994-08-01,"Man (Boy, if child)",Multi-Racial,No,No
+C00368,1959-06-10,"Woman (Girl, if child)",White,No,Yes
+C00369,1977-07-28,"Man (Boy, if child)",Asian or Asian American,No,No
+C00370,1986-07-18,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00371,1991-12-24,"Woman (Girl, if child)",Multi-Racial,Yes,No
+C00372,1971-09-26,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00373,1987-10-08,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00374,1972-08-08,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",Data not collected,Yes
+C00375,1970-05-14,"Man (Boy, if child)",White,No,No
+C00376,2010-08-01,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00377,2013-07-11,"Man (Boy, if child)",White,No,No
+C00378,2013-11-22,"Man (Boy, if child)",White,No,No
+C00379,1979-07-24,"Man (Boy, if child)",White,No,Yes
+C00380,1974-03-27,"Man (Boy, if child)",White,No,Yes
+C00381,1979-08-05,Transgender,"Black, African American, or African",No,
+C00382,2007-10-18,"Woman (Girl, if child)",Multi-Racial,No,No
+C00383,1982-01-13,"Man (Boy, if child)",White,No,Yes
+C00384,1955-10-19,"Man (Boy, if child)",Multi-Racial,No,No
+C00385,2003-11-01,"Man (Boy, if child)",White,No,No
+C00386,1974-02-21,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00387,1998-07-05,"Man (Boy, if child)",White,No,Yes
+C00388,1993-08-06,Non-Binary,"Black, African American, or African",No,No
+C00389,1977-01-09,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00390,1987-07-11,"Man (Boy, if child)",White,No,No
+C00391,1955-04-15,Questioning,White,No,No
+C00392,1995-06-11,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00393,1970-07-09,"Woman (Girl, if child)",White,No,No
+C00394,1993-07-09,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00395,1994-02-16,"Woman (Girl, if child)",White,Yes,No
+C00396,1959-01-24,"Woman (Girl, if child)",White,No,Yes
+C00397,1981-09-02,Non-Binary,White,No,Yes
+C00398,1976-06-08,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C00399,2014-11-03,"Man (Boy, if child)",White,No,No
+C00400,1993-11-02,"Man (Boy, if child)",White,No,No
+C00401,2001-01-08,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00402,1978-04-27,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00403,2013-01-20,"Man (Boy, if child)",White,No,No
+C00404,2001-03-08,"Man (Boy, if child)",Multi-Racial,No,No
+C00405,1976-03-16,"Woman (Girl, if child)",White,No,No
+C00406,1959-11-04,"Woman (Girl, if child)",White,No,Client doesn't know
+C00407,1965-10-07,"Man (Boy, if child)",White,No,Yes
+C00408,2004-08-23,"Woman (Girl, if child)",Asian or Asian American,Yes,Yes
+C00409,2001-05-25,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00410,1957-06-06,Transgender,"Black, African American, or African",No,No
+C00411,1991-10-20,"Woman (Girl, if child)",Multi-Racial,No,No
+C00412,2008-12-23,Questioning,"American Indian, Alaska Native, or Indigenous",No,Yes
+C00413,1988-02-25,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00414,1984-03-10,"Man (Boy, if child)",Multi-Racial,No,
+C00415,1982-02-19,"Woman (Girl, if child)",White,No,No
+C00416,1988-01-10,"Woman (Girl, if child)",White,No,No
+C00417,1982-10-22,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00418,1980-07-13,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C00419,1989-12-07,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00420,1979-02-19,"Woman (Girl, if child)",Multi-Racial,No,No
+C00421,2001-12-27,Non-Binary,White,No,Yes
+C00422,1977-11-08,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00423,1975-02-23,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00424,1991-05-28,"Woman (Girl, if child)",White,No,Yes
+C00425,2009-11-20,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00426,1968-02-26,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C00427,2026-10-26,"Man (Boy, if child)",White,No,No
+C00428,1970-01-12,"Woman (Girl, if child)","Black, African American, or African",Yes,Yes
+C00429,1997-09-14,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00430,1997-11-12,"Man (Boy, if child)","Black, African American, or African",No,No
+C00431,2001-02-17,"Man (Boy, if child)",White,Data not collected,No
+C00432,2002-11-11,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00433,2001-01-28,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00434,1981-07-27,Non-Binary,"Black, African American, or African",No,No
+C00435,2023-08-04,"Woman (Girl, if child)",Multi-Racial,No,No
+C00436,1986-07-12,"Man (Boy, if child)",White,No,Yes
+C00437,1997-11-27,"Man (Boy, if child)",Multi-Racial,No,No
+C00438,2005-08-23,"Man (Boy, if child)","Black, African American, or African",No,No
+C00439,1993-03-14,"Woman (Girl, if child)",White,No,Client doesn't know
+C00440,1990-03-24,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00441,2015-09-21,"Woman (Girl, if child)",White,No,No
+C00442,1998-05-20,"Man (Boy, if child)",Multi-Racial,No,No
+C00443,1974-09-25,"Woman (Girl, if child)",White,No,
+C00444,1997-08-15,"Woman (Girl, if child)",White,No,Yes
+C00445,2004-07-27,"Woman (Girl, if child)",White,No,No
+C00446,2009-12-19,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00447,1986-05-11,"Woman (Girl, if child)",Asian or Asian American,No,No
+C00448,1989-04-27,"Man (Boy, if child)",White,No,Client doesn't know
+C00449,1983-02-09,"Woman (Girl, if child)",White,No,Yes
+C00450,1988-08-08,"Man (Boy, if child)","Black, African American, or African",No,No
+C00451,1985-08-19,"Woman (Girl, if child)",White,No,No
+C00452,1987-10-22,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00453,2002-07-11,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00454,1967-01-16,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00455,1992-06-06,"Woman (Girl, if child)",Asian or Asian American,No,No
+C00456,1984-08-07,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00457,1980-06-26,Transgender,White,Yes,No
+C00458,2004-05-11,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00459,1988-05-20,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00460,1990-12-09,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00461,2003-09-01,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00462,2017-09-07,"Woman (Girl, if child)",Multi-Racial,No,No
+C00463,1967-02-08,"Woman (Girl, if child)","Black, African American, or African",Yes,Yes
+C00464,1978-12-14,"Woman (Girl, if child)",White,No,No
+C00465,1974-08-18,"Woman (Girl, if child)",Multi-Racial,No,No
+C00466,1992-04-23,"Man (Boy, if child)",Multi-Racial,No,No
+C00467,1988-08-21,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00468,2017-12-16,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00469,1976-08-26,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00470,1974-01-03,"Man (Boy, if child)","Black, African American, or African",No,No
+C00471,1996-05-08,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C00472,1980-07-23,"Man (Boy, if child)",White,No,Yes
+C00473,1983-04-10,"Woman (Girl, if child)",Multi-Racial,No,No
+C00474,1993-11-19,"Man (Boy, if child)","Black, African American, or African",No,No
+C00475,1974-06-16,"Woman (Girl, if child)",White,No,Yes
+C00476,1975-09-17,"Woman (Girl, if child)",White,No,No
+C00477,1999-06-14,"Man (Boy, if child)",White,No,Yes
+C00478,2004-12-18,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00479,1972-06-12,"Man (Boy, if child)","Black, African American, or African",No,No
+C00480,1973-12-15,Non-Binary,Asian or Asian American,No,No
+C00481,2004-05-10,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00482,1988-05-08,"Woman (Girl, if child)",White,No,No
+C00483,1984-02-24,"Woman (Girl, if child)",Multi-Racial,No,No
+C00484,1962-04-11,"Man (Boy, if child)",White,No,No
+C00485,1991-02-24,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00486,1999-09-25,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00487,1991-12-06,"Woman (Girl, if child)","Black, African American, or African",Data not collected,No
+C00488,1998-04-07,"Man (Boy, if child)",Asian or Asian American,No,No
+C00489,1975-12-16,"Woman (Girl, if child)",White,No,No
+C00490,1969-05-24,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,No,No
+C00491,1982-10-25,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00492,1967-09-20,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C00493,1996-05-04,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00494,1999-04-10,"Man (Boy, if child)","Black, African American, or African",No,No
+C00495,2000-04-12,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00496,1999-03-10,"Man (Boy, if child)","Black, African American, or African",No,No
+C00497,1956-01-23,"Woman (Girl, if child)",White,No,No
+C00498,1981-09-05,"Woman (Girl, if child)",Multi-Racial,Yes,No
+C00499,1983-05-02,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C00500,1989-01-18,"Man (Boy, if child)",White,No,No
+C00501,1974-05-23,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00502,1983-03-21,Questioning,Multi-Racial,No,Yes
+C00503,1971-08-04,"Woman (Girl, if child)",Multi-Racial,Data not collected,Yes
+C00504,2001-01-19,"Man (Boy, if child)",White,Yes,Yes
+C00505,2004-05-16,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C00506,1972-08-15,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C00507,2001-06-06,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00508,1982-01-09,"Woman (Girl, if child)",White,Data not collected,Client doesn't know
+C00509,1978-08-04,"Man (Boy, if child)","Black, African American, or African",No,No
+C00510,1965-02-13,"Man (Boy, if child)","Black, African American, or African",No,No
+C00511,1964-08-03,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00512,1983-10-21,"Woman (Girl, if child)",White,Yes,No
+C00513,2018-11-02,"Woman (Girl, if child)",Multi-Racial,No,No
+C00514,2019-03-05,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00515,1986-10-10,"Woman (Girl, if child)",White,No,No
+C00516,2001-02-08,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00517,1970-02-18,"Woman (Girl, if child)",White,No,Yes
+C00518,1996-07-20,"Man (Boy, if child)",Multi-Racial,Yes,Yes
+C00519,1983-10-26,"Woman (Girl, if child)",White,No,Yes
+C00520,1984-10-08,"Woman (Girl, if child)",White,No,Yes
+C00521,1989-09-13,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C00522,1981-08-15,"Woman (Girl, if child)",White,No,Yes
+C00523,1994-05-28,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00524,1984-10-14,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00525,2005-05-19,"Man (Boy, if child)",White,No,No
+C00526,2005-10-02,"Man (Boy, if child)","Black, African American, or African",No,No
+C00527,1972-10-24,"Woman (Girl, if child)",White,No,No
+C00528,1978-02-25,"Woman (Girl, if child)",White,No,No
+C00529,2026-04-21,"Woman (Girl, if child)",White,No,No
+C00530,2011-04-09,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C00531,1960-11-03,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00532,1964-03-08,"Woman (Girl, if child)",White,No,Yes
+C00533,2026-03-18,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00534,1992-02-06,"Woman (Girl, if child)",White,No,No
+C00535,1981-01-14,"Man (Boy, if child)",Multi-Racial,Yes,Yes
+C00536,1964-08-23,"Man (Boy, if child)",White,Yes,No
+C00537,2008-10-16,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00538,1998-05-02,"Man (Boy, if child)",White,No,No
+C00539,1998-04-10,"Woman (Girl, if child)","Black, African American, or African",No,Client doesn't know
+C00540,1982-12-10,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",Yes,No
+C00541,1988-12-28,"Woman (Girl, if child)",White,Yes,No
+C00542,1975-08-03,"Woman (Girl, if child)",White,Yes,No
+C00543,1985-11-08,"Man (Boy, if child)",White,No,No
+C00544,2002-05-26,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00545,2010-11-19,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00546,2004-11-26,"Man (Boy, if child)",White,Yes,No
+C00547,2006-04-14,"Woman (Girl, if child)",Multi-Racial,No,No
+C00548,1971-02-18,"Man (Boy, if child)","Black, African American, or African",No,No
+C00549,2005-04-21,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00550,2008-03-09,Questioning,Multi-Racial,No,Yes
+C00551,1977-03-03,"Man (Boy, if child)",White,No,No
+C00552,2003-01-06,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00553,2003-05-20,"Man (Boy, if child)",Multi-Racial,No,No
+C00554,1962-12-27,"Man (Boy, if child)","Black, African American, or African",No,No
+C00555,1985-10-10,"Man (Boy, if child)","Black, African American, or African",No,No
+C00556,1963-08-04,"Man (Boy, if child)",White,No,No
+C00557,2002-08-23,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00558,1986-05-23,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00559,1999-07-09,"Woman (Girl, if child)",White,No,No
+C00560,1992-09-18,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00561,2012-08-15,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",Yes,No
+C00562,1983-02-20,"Man (Boy, if child)",White,No,No
+C00563,1981-01-14,"Man (Boy, if child)",Multi-Racial,No,No
+C00564,2012-12-11,"Man (Boy, if child)",White,No,Yes
+C00565,1978-10-09,"Woman (Girl, if child)",White,No,No
+C00566,1992-01-03,"Man (Boy, if child)",White,No,Yes
+C00567,1961-04-22,"Woman (Girl, if child)",White,No,No
+C00568,2010-10-19,"Woman (Girl, if child)",Asian or Asian American,Yes,No
+C00569,1973-01-25,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C00570,1968-11-27,"Man (Boy, if child)",Multi-Racial,No,No
+C00571,1954-05-19,"Man (Boy, if child)",White,No,No
+C00572,1959-01-25,"Man (Boy, if child)","Black, African American, or African",No,No
+C00573,1988-03-16,"Woman (Girl, if child)",Multi-Racial,No,No
+C00574,2012-09-21,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00575,1974-08-09,"Woman (Girl, if child)",White,No,Yes
+C00576,1991-03-19,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00577,2016-07-21,"Man (Boy, if child)",White,Yes,Client doesn't know
+C00578,1977-08-03,"Man (Boy, if child)",Asian or Asian American,No,No
+C00579,1990-08-12,"Woman (Girl, if child)",White,Data not collected,Yes
+C00580,1980-07-11,"Woman (Girl, if child)",Asian or Asian American,No,No
+C00581,2008-06-22,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00582,1980-02-28,"Woman (Girl, if child)",White,No,Yes
+C00583,1973-03-11,"Man (Boy, if child)",White,Yes,No
+C00584,1964-07-23,"Man (Boy, if child)",White,No,No
+C00585,2017-08-10,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C00586,1969-11-13,"Woman (Girl, if child)",White,No,Yes
+C00587,2004-09-02,"Woman (Girl, if child)",White,No,Yes
+C00588,1974-08-03,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C00589,2018-06-09,"Woman (Girl, if child)",White,No,No
+C00590,1998-06-04,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00591,1979-07-28,"Man (Boy, if child)",White,No,Yes
+C00592,1978-09-27,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00593,2008-01-22,"Man (Boy, if child)",White,No,No
+C00594,2007-09-15,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00595,1985-07-02,"Man (Boy, if child)",White,No,No
+C00596,2026-04-17,"Woman (Girl, if child)",Multi-Racial,No,No
+C00597,1965-06-20,"Woman (Girl, if child)","Black, African American, or African",Yes,No
+C00598,1972-08-21,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",Yes,No
+C00599,1979-08-25,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00600,1999-01-07,"Woman (Girl, if child)",Multi-Racial,No,No
+C00601,1978-05-18,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00602,1989-03-10,"Man (Boy, if child)",Asian or Asian American,No,Client doesn't know
+C00603,2003-08-23,"Man (Boy, if child)","Black, African American, or African",No,No
+C00604,1992-08-04,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00605,1995-01-21,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00606,1970-10-26,"Woman (Girl, if child)",Multi-Racial,No,No
+C00607,1987-04-23,Questioning,Asian or Asian American,No,Client doesn't know
+C00608,1990-03-10,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00609,1992-09-01,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C00610,1980-09-14,"Man (Boy, if child)",White,No,No
+C00611,2000-02-08,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C00612,1984-02-15,"Woman (Girl, if child)",White,No,No
+C00613,1979-02-21,"Man (Boy, if child)","Black, African American, or African",No,No
+C00614,1947-03-16,"Man (Boy, if child)",White,No,Client doesn't know
+C00615,1990-12-10,"Man (Boy, if child)","Black, African American, or African",No,No
+C00616,1974-09-23,"Woman (Girl, if child)",Asian or Asian American,No,No
+C00617,2012-05-14,"Woman (Girl, if child)","Black, African American, or African",Data not collected,Yes
+C00618,1981-08-16,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00619,1984-04-15,"Woman (Girl, if child)",White,No,Yes
+C00620,2011-09-05,"Woman (Girl, if child)",Multi-Racial,Data not collected,No
+C00621,1990-07-07,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00622,1991-10-17,Transgender,"Black, African American, or African",No,No
+C00623,1973-12-05,"Man (Boy, if child)",Multi-Racial,No,No
+C00624,1977-02-09,"Woman (Girl, if child)",Asian or Asian American,No,No
+C00625,2006-07-11,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00626,1972-09-09,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00627,2003-01-10,"Man (Boy, if child)",Multi-Racial,No,No
+C00628,1989-12-10,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00629,1993-10-19,"Man (Boy, if child)",White,No,Yes
+C00630,1994-11-16,"Man (Boy, if child)","Black, African American, or African",No,No
+C00631,1956-03-15,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00632,1971-09-16,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00633,1993-06-11,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00634,1974-09-25,"Man (Boy, if child)","Black, African American, or African",No,No
+C00635,1980-09-13,"Man (Boy, if child)",Multi-Racial,No,No
+C00636,2004-08-11,"Woman (Girl, if child)","Black, African American, or African",No,Client doesn't know
+C00637,1968-04-23,Non-Binary,White,Data not collected,Yes
+C00638,1990-04-19,"Woman (Girl, if child)",White,No,Yes
+C00639,1992-07-08,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,
+C00640,1992-07-02,"Man (Boy, if child)",White,No,Yes
+C00641,1989-06-24,"Man (Boy, if child)",White,No,No
+C00642,1977-08-23,"Man (Boy, if child)",White,No,Yes
+C00643,1981-07-13,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00644,1980-11-26,"Man (Boy, if child)",White,No,Yes
+C00645,1973-11-05,Non-Binary,Multi-Racial,No,Yes
+C00646,1994-08-02,"Man (Boy, if child)",White,No,No
+C00647,1980-03-17,"Man (Boy, if child)",White,Yes,Yes
+C00648,1987-10-11,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00649,1977-02-28,"Man (Boy, if child)",White,No,No
+C00650,1972-08-04,"Woman (Girl, if child)",White,No,No
+C00651,1991-09-15,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00652,1995-01-24,Questioning,White,No,No
+C00653,1989-03-14,"Man (Boy, if child)",White,No,Yes
+C00654,2004-11-05,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00655,1995-02-16,"Woman (Girl, if child)",Multi-Racial,No,No
+C00656,1975-05-11,"Woman (Girl, if child)","Black, African American, or African",Yes,Yes
+C00657,1974-10-23,"Man (Boy, if child)","Black, African American, or African",Yes,Yes
+C00658,2002-07-21,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00659,1983-02-28,"Man (Boy, if child)",White,No,No
+C00660,2001-06-28,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00661,1977-11-28,"Woman (Girl, if child)",White,No,No
+C00662,1964-09-13,"Man (Boy, if child)",White,No,Yes
+C00663,1988-06-21,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C00664,1990-12-25,"Woman (Girl, if child)",White,No,
+C00665,2016-08-28,"Man (Boy, if child)","Black, African American, or African",No,No
+C00666,1987-09-02,"Woman (Girl, if child)",Multi-Racial,No,No
+C00667,1976-10-03,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00668,1957-04-21,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00669,1965-11-10,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00670,1995-04-24,"Man (Boy, if child)","Black, African American, or African",No,No
+C00671,1975-02-14,"Woman (Girl, if child)","Black, African American, or African",Yes,Yes
+C00672,1977-02-25,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00673,1954-11-23,"Woman (Girl, if child)","Black, African American, or African",No,Client doesn't know
+C00674,2011-02-15,"Man (Boy, if child)",Multi-Racial,Yes,Yes
+C00675,1996-03-23,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00676,1994-05-01,"Woman (Girl, if child)",Asian or Asian American,No,No
+C00677,1991-01-11,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Client doesn't know
+C00678,1983-01-10,"Man (Boy, if child)",Multi-Racial,No,No
+C00679,1999-06-12,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00680,2015-07-05,"Woman (Girl, if child)",Multi-Racial,No,No
+C00681,1994-04-17,Non-Binary,White,No,Yes
+C00682,1983-07-19,"Man (Boy, if child)","Black, African American, or African",No,No
+C00683,1984-11-26,"Man (Boy, if child)",Multi-Racial,No,No
+C00684,1982-03-06,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00685,2001-03-03,"Woman (Girl, if child)",White,No,No
+C00686,1990-10-28,"Man (Boy, if child)",Asian or Asian American,No,No
+C00687,1989-07-20,"Man (Boy, if child)",Asian or Asian American,No,No
+C00688,1987-11-08,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00689,2001-08-19,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00690,1954-03-08,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00691,1975-08-21,"Man (Boy, if child)",Multi-Racial,No,No
+C00692,1992-05-15,"Man (Boy, if child)",Multi-Racial,No,No
+C00693,1986-05-22,"Man (Boy, if child)",White,No,Yes
+C00694,2014-01-26,"Man (Boy, if child)",Multi-Racial,No,
+C00695,2023-08-10,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,No,No
+C00696,1956-11-18,"Man (Boy, if child)",White,No,No
+C00697,1989-03-03,"Woman (Girl, if child)",White,Yes,Yes
+C00698,1988-08-12,"Man (Boy, if child)",White,No,No
+C00699,1986-10-10,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00700,1993-11-14,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00701,1992-12-09,"Woman (Girl, if child)",White,No,Yes
+C00702,1994-08-28,"Woman (Girl, if child)",Asian or Asian American,No,No
+C00703,1990-05-07,"Woman (Girl, if child)",White,No,Yes
+C00704,1988-07-28,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00705,1971-08-04,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00706,1987-04-13,"Man (Boy, if child)",White,No,Yes
+C00707,1985-10-12,"Man (Boy, if child)","Black, African American, or African",No,No
+C00708,2008-10-10,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00709,1972-12-10,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00710,2006-01-27,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",Yes,No
+C00711,1990-11-13,"Woman (Girl, if child)",White,No,No
+C00712,2008-05-01,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00713,1988-10-28,"Woman (Girl, if child)",Multi-Racial,No,No
+C00714,1985-11-25,"Woman (Girl, if child)",Asian or Asian American,No,No
+C00715,2004-12-02,"Woman (Girl, if child)",White,No,No
+C00716,1962-10-24,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00717,1975-08-27,"Woman (Girl, if child)",White,No,No
+C00718,1973-05-25,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00719,1965-04-20,"Woman (Girl, if child)",Multi-Racial,No,No
+C00720,2026-06-08,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00721,2003-11-07,"Man (Boy, if child)",White,No,
+C00722,1993-10-09,"Woman (Girl, if child)",White,No,Yes
+C00723,1993-11-25,"Woman (Girl, if child)",White,No,Yes
+C00724,1976-12-25,"Woman (Girl, if child)",White,No,Yes
+C00725,1980-11-22,"Man (Boy, if child)",White,No,Yes
+C00726,1995-03-21,Transgender,White,No,No
+C00727,1965-02-21,"Man (Boy, if child)",White,No,Yes
+C00728,1952-11-02,"Woman (Girl, if child)",White,No,No
+C00729,1989-05-26,"Man (Boy, if child)",Multi-Racial,No,No
+C00730,2018-08-02,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00731,1966-10-12,"Woman (Girl, if child)",White,No,No
+C00732,1983-12-05,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00733,1994-02-10,"Man (Boy, if child)",White,No,No
+C00734,1964-06-24,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00735,1996-07-06,"Man (Boy, if child)",White,No,No
+C00736,1989-04-05,"Woman (Girl, if child)",White,No,No
+C00737,2026-09-12,"Man (Boy, if child)",White,No,Yes
+C00738,1982-09-17,"Woman (Girl, if child)",White,No,No
+C00739,2016-05-27,"Woman (Girl, if child)",White,No,Yes
+C00740,1976-03-09,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00741,1976-08-26,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C00742,1994-05-24,"Man (Boy, if child)",Asian or Asian American,No,No
+C00743,1963-06-26,"Woman (Girl, if child)",Asian or Asian American,No,No
+C00744,1987-02-15,"Woman (Girl, if child)",White,No,No
+C00745,1994-02-05,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00746,1999-04-28,"Woman (Girl, if child)",White,No,No
+C00747,1991-11-24,"Man (Boy, if child)",White,No,Yes
+C00748,2019-11-13,"Woman (Girl, if child)",White,No,No
+C00749,1977-09-12,"Man (Boy, if child)",White,No,No
+C00750,1979-02-26,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00751,1988-07-01,"Woman (Girl, if child)","Black, African American, or African",No,Client doesn't know
+C00752,1993-05-18,"Man (Boy, if child)","Black, African American, or African",No,No
+C00753,1999-02-15,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",Yes,No
+C00754,1998-06-22,"Man (Boy, if child)",White,No,Yes
+C00755,1971-12-22,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C00756,1992-05-19,"Man (Boy, if child)",White,No,No
+C00757,1965-07-27,"Man (Boy, if child)","Black, African American, or African",No,No
+C00758,1976-11-12,"Man (Boy, if child)",White,No,Yes
+C00759,2007-02-22,"Man (Boy, if child)",White,No,No
+C00760,1986-04-16,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00761,1995-01-20,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C00762,1974-09-11,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C00763,1977-10-08,"Man (Boy, if child)",White,No,No
+C00764,1972-11-03,Non-Binary,Multi-Racial,No,Yes
+C00765,1993-11-27,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00766,1994-08-23,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C00767,1992-05-21,"Woman (Girl, if child)",White,No,No
+C00768,1977-07-04,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00769,1980-03-02,"Woman (Girl, if child)",White,No,Yes
+C00770,1997-01-10,"Woman (Girl, if child)",White,No,No
+C00771,1974-08-04,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00772,1983-02-08,"Woman (Girl, if child)",White,No,Yes
+C00773,2000-09-05,"Man (Boy, if child)","Black, African American, or African",No,No
+C00774,2003-07-15,"Woman (Girl, if child)",White,No,No
+C00775,2000-06-22,"Woman (Girl, if child)",White,No,No
+C00776,1964-12-23,"Man (Boy, if child)","Black, African American, or African",No,No
+C00777,1983-09-14,"Man (Boy, if child)","Black, African American, or African",No,Client doesn't know
+C00778,1984-10-24,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00779,2016-12-05,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00780,1987-07-21,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C00781,1971-02-27,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00782,1995-08-20,"Woman (Girl, if child)",Multi-Racial,Yes,Yes
+C00783,1990-07-09,"Man (Boy, if child)",White,No,No
+C00784,1987-01-23,"Man (Boy, if child)",White,No,Yes
+C00785,2014-06-07,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00786,1949-08-15,Transgender,"Black, African American, or African",No,Yes
+C00787,1985-04-28,"Man (Boy, if child)",White,No,Client doesn't know
+C00788,2005-06-04,"Woman (Girl, if child)",White,No,No
+C00789,1997-11-12,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00790,1992-09-21,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C00791,1988-06-02,"Man (Boy, if child)",White,No,No
+C00792,1980-07-09,Questioning,White,No,No
+C00793,1989-04-04,"Woman (Girl, if child)",White,No,No
+C00794,1971-08-03,Questioning,"Black, African American, or African",No,No
+C00795,1986-11-07,"Woman (Girl, if child)",White,No,Yes
+C00796,2020-11-21,"Man (Boy, if child)",White,No,No
+C00797,1985-10-01,"Woman (Girl, if child)",Multi-Racial,No,No
+C00798,1995-01-26,"Man (Boy, if child)",White,No,No
+C00799,2000-06-08,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00800,2007-03-26,"Man (Boy, if child)",White,No,Yes
+C00801,1987-10-07,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00802,1986-02-27,"Man (Boy, if child)",Asian or Asian American,No,No
+C00803,1984-09-07,"Man (Boy, if child)","Black, African American, or African",No,No
+C00804,1989-10-07,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00805,1976-04-11,"Man (Boy, if child)",White,No,Yes
+C00806,1956-03-26,"Man (Boy, if child)","Black, African American, or African",No,No
+C00807,2010-10-01,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C00808,2020-05-28,"Woman (Girl, if child)",Multi-Racial,No,No
+C00809,1989-03-05,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C00810,1990-09-09,"Man (Boy, if child)","Black, African American, or African",No,No
+C00811,1978-03-04,"Woman (Girl, if child)",Multi-Racial,No,No
+C00812,2006-11-28,"Man (Boy, if child)",White,No,No
+C00813,1984-01-05,"Man (Boy, if child)",White,No,Yes
+C00814,1954-01-12,"Woman (Girl, if child)",White,No,No
+C00815,1998-04-19,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C00816,1984-06-01,"Woman (Girl, if child)",White,No,Yes
+C00817,2017-03-09,"Man (Boy, if child)","Black, African American, or African",Data not collected,Yes
+C00818,1989-01-05,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00819,1990-12-14,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C00820,1976-09-04,"Man (Boy, if child)",White,No,No
+C00821,1982-12-03,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00822,2026-08-15,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00823,1977-06-17,Transgender,Multi-Racial,Yes,No
+C00824,1981-10-04,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00825,1990-08-17,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C00826,1994-04-20,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00827,1979-01-24,Questioning,"Black, African American, or African",No,No
+C00828,1992-11-17,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00829,1989-05-15,"Woman (Girl, if child)",Asian or Asian American,No,No
+C00830,1983-11-01,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00831,1952-01-16,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00832,1984-07-14,"Woman (Girl, if child)",Multi-Racial,No,No
+C00833,2003-11-04,"Woman (Girl, if child)",White,No,Client doesn't know
+C00834,1992-08-23,"Man (Boy, if child)",Asian or Asian American,No,No
+C00835,1997-08-03,"Man (Boy, if child)",White,No,No
+C00836,2006-02-11,"Woman (Girl, if child)",White,No,No
+C00837,1972-10-05,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00838,1980-02-05,"Man (Boy, if child)",White,No,Yes
+C00839,1999-05-20,"Woman (Girl, if child)",White,No,Yes
+C00840,1978-11-19,Transgender,White,No,No
+C00841,1981-09-23,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00842,2002-06-13,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00843,2013-10-17,"Woman (Girl, if child)",White,No,Yes
+C00844,1993-05-15,Transgender,"Black, African American, or African",No,No
+C00845,1997-09-20,"Man (Boy, if child)",White,No,No
+C00846,2003-07-04,"Man (Boy, if child)",White,No,Yes
+C00847,1991-12-04,"Man (Boy, if child)",White,No,Yes
+C00848,1992-11-21,"Man (Boy, if child)",White,No,No
+C00849,2016-09-24,"Man (Boy, if child)",White,No,No
+C00850,2002-04-14,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00851,1998-08-08,"Man (Boy, if child)",White,No,Yes
+C00852,2026-07-11,Non-Binary,Multi-Racial,No,No
+C00853,1995-08-13,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C00854,2004-07-24,"Woman (Girl, if child)",White,No,No
+C00855,1987-02-11,"Woman (Girl, if child)",White,Yes,No
+C00856,1997-07-11,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00857,1996-11-09,"Man (Boy, if child)",White,No,Yes
+C00858,2001-06-05,"Man (Boy, if child)",Multi-Racial,No,No
+C00859,1970-11-16,"Woman (Girl, if child)",White,No,No
+C00860,1975-02-03,"Woman (Girl, if child)",White,No,No
+C00861,2014-02-03,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00862,1978-07-04,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C00863,1993-12-24,"Woman (Girl, if child)",White,No,Yes
+C00864,1987-06-26,"Woman (Girl, if child)",Multi-Racial,No,No
+C00865,1984-03-18,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00866,1986-01-19,"Woman (Girl, if child)",White,No,Yes
+C00867,2006-09-18,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C00868,1995-06-22,"Woman (Girl, if child)",White,No,Yes
+C00869,1985-02-14,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00870,1981-06-28,"Woman (Girl, if child)",White,No,No
+C00871,2013-11-25,"Woman (Girl, if child)",White,No,No
+C00872,1992-07-28,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00873,1999-12-02,"Man (Boy, if child)","Black, African American, or African",No,No
+C00874,1978-05-20,"Woman (Girl, if child)",White,Data not collected,No
+C00875,2002-05-12,Transgender,White,No,
+C00876,1985-02-19,Transgender,White,No,Yes
+C00877,1990-09-07,"Man (Boy, if child)","Black, African American, or African",Data not collected,No
+C00878,1994-03-22,"Woman (Girl, if child)",White,No,No
+C00879,1984-08-08,"Man (Boy, if child)",White,Data not collected,No
+C00880,1998-02-12,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C00881,1969-09-12,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00882,1998-02-25,"Woman (Girl, if child)",Multi-Racial,No,No
+C00883,1985-05-19,Transgender,White,No,Yes
+C00884,2011-04-26,"Woman (Girl, if child)","Black, African American, or African",Yes,Client doesn't know
+C00885,1978-07-28,"Woman (Girl, if child)",Multi-Racial,Yes,No
+C00886,1987-09-25,"Man (Boy, if child)",Asian or Asian American,No,No
+C00887,1982-10-20,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00888,2003-11-21,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00889,1979-09-01,"Man (Boy, if child)",Asian or Asian American,No,No
+C00890,1986-10-22,"Man (Boy, if child)","Black, African American, or African",No,No
+C00891,2002-12-09,"Man (Boy, if child)","Black, African American, or African",No,No
+C00892,1990-01-06,"Man (Boy, if child)",White,No,No
+C00893,2008-05-23,"Man (Boy, if child)",White,No,Yes
+C00894,2016-05-11,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00895,2009-06-01,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00896,2009-03-28,"Man (Boy, if child)",White,No,No
+C00897,1983-03-19,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00898,1985-11-13,"Woman (Girl, if child)",White,No,Yes
+C00899,1981-02-05,"Woman (Girl, if child)",White,No,Client doesn't know
+C00900,2018-12-21,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00901,1989-01-03,"Man (Boy, if child)",Asian or Asian American,No,No
+C00902,2013-12-17,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C00903,1989-04-13,"Man (Boy, if child)",White,No,Client doesn't know
+C00904,2008-07-15,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00905,1975-06-06,"Man (Boy, if child)",White,Yes,Client doesn't know
+C00906,2006-06-10,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00907,1968-12-11,"Woman (Girl, if child)",White,Yes,Yes
+C00908,1998-10-20,"Man (Boy, if child)",Multi-Racial,No,No
+C00909,1984-02-02,"Man (Boy, if child)","Black, African American, or African",No,No
+C00910,1983-03-06,"Woman (Girl, if child)",White,No,No
+C00911,1979-10-02,Questioning,"Black, African American, or African",No,No
+C00912,2000-11-03,"Man (Boy, if child)",White,No,No
+C00913,1997-05-15,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00914,1986-11-14,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00915,1999-08-20,"Man (Boy, if child)",White,No,No
+C00916,1974-08-14,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C00917,2000-05-07,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00918,1964-09-04,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C00919,1993-06-14,"Woman (Girl, if child)","Black, African American, or African",Yes,No
+C00920,1996-02-10,"Man (Boy, if child)",White,No,No
+C00921,1988-11-22,"Woman (Girl, if child)",White,No,No
+C00922,2022-10-16,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00923,1987-09-22,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C00924,2002-05-02,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00925,1995-04-13,"Woman (Girl, if child)","Black, African American, or African",Data not collected,No
+C00926,1990-10-02,"Woman (Girl, if child)",White,No,No
+C00927,1994-01-07,"Woman (Girl, if child)",Multi-Racial,No,No
+C00928,1975-05-07,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00929,1991-03-25,"Man (Boy, if child)",White,No,No
+C00930,1998-05-10,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00931,1973-06-04,"Woman (Girl, if child)",White,Yes,No
+C00932,2007-01-16,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00933,1968-12-14,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00934,1987-03-05,"Woman (Girl, if child)",Asian or Asian American,No,No
+C00935,1986-07-18,"Woman (Girl, if child)",White,No,Yes
+C00936,1953-12-08,"Man (Boy, if child)",White,Yes,No
+C00937,2001-09-18,"Man (Boy, if child)","Black, African American, or African",No,No
+C00938,1991-11-26,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00939,1965-06-03,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C00940,1977-07-28,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00941,1991-12-02,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00942,2012-07-01,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00943,1985-08-03,"Woman (Girl, if child)",White,No,No
+C00944,1975-06-19,Questioning,White,No,No
+C00945,1976-07-19,"Man (Boy, if child)","Black, African American, or African",No,No
+C00946,1968-07-23,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00947,2007-11-14,"Woman (Girl, if child)",Multi-Racial,Yes,Yes
+C00948,2005-05-04,"Man (Boy, if child)",White,No,No
+C00949,1984-07-01,"Man (Boy, if child)",White,No,No
+C00950,1988-06-06,Non-Binary,"American Indian, Alaska Native, or Indigenous",No,No
+C00951,1988-10-15,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00952,1973-12-12,"Woman (Girl, if child)",Asian or Asian American,No,No
+C00953,2005-02-14,"Man (Boy, if child)","Black, African American, or African",Yes,Yes
+C00954,1959-02-08,"Woman (Girl, if child)",White,No,No
+C00955,2008-07-19,"Woman (Girl, if child)",Multi-Racial,No,No
+C00956,2001-07-17,"Woman (Girl, if child)",White,No,No
+C00957,1967-02-13,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00958,1992-05-24,"Man (Boy, if child)","Black, African American, or African",No,No
+C00959,1989-06-08,Non-Binary,"Black, African American, or African",No,No
+C00960,2010-06-25,"Woman (Girl, if child)",White,No,No
+C00961,1998-03-03,"Man (Boy, if child)","Black, African American, or African",Yes,Yes
+C00962,1979-09-21,"Woman (Girl, if child)",Multi-Racial,No,No
+C00963,1968-02-17,"Man (Boy, if child)","Black, African American, or African",No,No
+C00964,1978-09-07,Non-Binary,"Black, African American, or African",No,No
+C00965,1973-06-12,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00966,1995-12-27,"Woman (Girl, if child)",Multi-Racial,No,No
+C00967,1989-11-27,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00968,2015-03-08,"Woman (Girl, if child)","Black, African American, or African",Yes,No
+C00969,1996-02-05,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C00970,1991-05-07,"Woman (Girl, if child)",White,No,No
+C00971,1990-03-20,"Man (Boy, if child)",Multi-Racial,No,No
+C00972,1988-03-25,"Man (Boy, if child)",Multi-Racial,No,No
+C00973,1988-11-03,"Man (Boy, if child)",White,No,Yes
+C00974,1972-03-25,"Man (Boy, if child)",White,No,No
+C00975,1993-11-16,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00976,1996-08-25,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00977,1977-10-25,"Woman (Girl, if child)",White,Yes,Yes
+C00978,1994-10-15,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00979,1995-11-19,"Woman (Girl, if child)",Asian or Asian American,No,No
+C00980,1982-11-21,"Man (Boy, if child)","Black, African American, or African",No,No
+C00981,1986-10-11,"Man (Boy, if child)","Black, African American, or African",No,No
+C00982,1976-11-11,"Woman (Girl, if child)",White,No,No
+C00983,1976-03-15,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00984,1982-02-16,"Man (Boy, if child)",White,No,Yes
+C00985,1995-08-21,"Woman (Girl, if child)",White,No,No
+C00986,1970-05-26,"Woman (Girl, if child)",White,No,No
+C00987,1985-05-19,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00988,1970-01-12,"Man (Boy, if child)",Multi-Racial,No,No
+C00989,2011-09-03,"Woman (Girl, if child)",White,No,Yes
+C00990,2007-05-15,"Woman (Girl, if child)","Black, African American, or African",No,No
+C00991,1972-08-02,"Woman (Girl, if child)",White,No,Yes
+C00992,1993-01-12,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C00993,1981-05-03,"Man (Boy, if child)","Black, African American, or African",No,No
+C00994,2001-11-28,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C00995,1991-02-20,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00996,1968-10-17,Non-Binary,White,No,No
+C00997,1986-07-15,"Woman (Girl, if child)","Black, African American, or African",Data not collected,No
+C00998,2003-10-18,Questioning,Asian or Asian American,No,No
+C00999,1985-12-02,Questioning,White,No,Yes
+C01000,1971-08-26,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Client doesn't know
+C01001,2002-10-21,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,Yes,No
+C01002,2004-04-11,"Man (Boy, if child)",White,No,Yes
+C01003,1956-10-16,"Man (Boy, if child)","Black, African American, or African",No,No
+C01004,1971-09-05,"Woman (Girl, if child)",Multi-Racial,No,No
+C01005,2016-01-15,Transgender,White,No,No
+C01006,1993-02-26,"Man (Boy, if child)",White,No,No
+C01007,1996-06-23,"Man (Boy, if child)",White,No,Yes
+C01008,1965-02-17,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01009,1970-11-06,"Woman (Girl, if child)",Multi-Racial,No,No
+C01010,1983-01-08,"Woman (Girl, if child)",White,No,Yes
+C01011,2012-12-15,"Woman (Girl, if child)",White,No,Yes
+C01012,2004-08-17,Transgender,Multi-Racial,No,Yes
+C01013,2008-09-20,"Woman (Girl, if child)",White,No,No
+C01014,2021-03-12,"Woman (Girl, if child)",White,No,No
+C01015,1985-06-10,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01016,1978-07-14,"Woman (Girl, if child)",White,No,Yes
+C01017,1964-06-22,"Man (Boy, if child)",White,No,No
+C01018,1996-10-02,"Woman (Girl, if child)",White,Yes,Yes
+C01019,1957-11-21,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01020,1992-06-03,"Man (Boy, if child)",White,No,
+C01021,1976-06-04,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01022,1982-09-22,"Woman (Girl, if child)","Black, African American, or African",No,Client doesn't know
+C01023,1999-07-10,"Man (Boy, if child)",White,No,No
+C01024,2003-05-24,"Woman (Girl, if child)",White,No,No
+C01025,2006-11-20,"Man (Boy, if child)",Asian or Asian American,No,No
+C01026,1965-03-11,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01027,2000-02-19,"Woman (Girl, if child)","Black, African American, or African",Yes,Yes
+C01028,1973-11-05,"Woman (Girl, if child)",White,No,Client doesn't know
+C01029,1984-06-10,"Man (Boy, if child)","Black, African American, or African",No,No
+C01030,1992-11-23,"Woman (Girl, if child)",Multi-Racial,No,No
+C01031,2009-11-13,"Man (Boy, if child)",Multi-Racial,No,No
+C01032,1974-03-20,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C01033,1995-12-03,"Man (Boy, if child)",White,No,No
+C01034,2005-05-18,"Man (Boy, if child)",White,No,No
+C01035,1992-07-21,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01036,1991-06-27,"Man (Boy, if child)",White,No,No
+C01037,2000-03-22,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C01038,1998-12-27,"Man (Boy, if child)",Multi-Racial,No,No
+C01039,2002-12-22,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C01040,1972-09-03,"Man (Boy, if child)",White,No,Yes
+C01041,1996-11-22,"Man (Boy, if child)","Black, African American, or African",No,No
+C01042,1978-07-17,"Woman (Girl, if child)",White,No,No
+C01043,1989-06-01,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01044,2010-06-10,"Woman (Girl, if child)",White,No,No
+C01045,1958-03-07,"Woman (Girl, if child)",White,No,Yes
+C01046,1985-06-25,"Man (Boy, if child)",White,No,No
+C01047,1988-08-07,"Man (Boy, if child)","Black, African American, or African",No,No
+C01048,2001-04-05,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01049,2011-03-03,"Man (Boy, if child)",White,No,No
+C01050,1974-05-28,"Man (Boy, if child)",White,No,No
+C01051,2010-02-17,"Man (Boy, if child)",White,No,No
+C01052,1978-09-27,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01053,2005-12-17,"Man (Boy, if child)",Asian or Asian American,No,No
+C01054,2007-01-22,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01055,1983-06-25,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01056,1991-10-05,"Man (Boy, if child)",Multi-Racial,No,No
+C01057,2000-10-13,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C01058,1976-03-06,"Woman (Girl, if child)",White,No,No
+C01059,1987-03-27,"Man (Boy, if child)",White,No,No
+C01060,1969-12-25,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C01061,2014-10-26,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01062,1993-03-24,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01063,1991-08-02,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01064,2018-07-12,"Woman (Girl, if child)",White,No,No
+C01065,1983-11-24,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01066,1996-04-15,"Woman (Girl, if child)",White,No,No
+C01067,1979-10-10,"Woman (Girl, if child)",Multi-Racial,No,No
+C01068,1990-12-26,"Woman (Girl, if child)",Asian or Asian American,No,No
+C01069,1994-08-08,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01070,2000-09-08,"Woman (Girl, if child)",White,No,Yes
+C01071,2003-05-26,"Woman (Girl, if child)",White,No,Client doesn't know
+C01072,1994-08-27,"Man (Boy, if child)","Black, African American, or African",No,No
+C01073,2008-04-12,"Man (Boy, if child)","Black, African American, or African",No,No
+C01074,1986-11-19,"Man (Boy, if child)",White,Data not collected,Client doesn't know
+C01075,1998-08-15,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01076,1972-05-25,"Man (Boy, if child)","Black, African American, or African",No,No
+C01077,2001-07-17,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01078,1960-09-14,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01079,1987-03-27,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01080,1979-04-26,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01081,1981-10-05,"Man (Boy, if child)",White,No,Yes
+C01082,1971-05-02,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01083,2000-11-16,"Man (Boy, if child)","Black, African American, or African",Data not collected,No
+C01084,1975-06-18,"Man (Boy, if child)","Black, African American, or African",No,No
+C01085,1976-02-23,"Man (Boy, if child)",White,No,No
+C01086,1970-09-28,"Man (Boy, if child)",White,Yes,Yes
+C01087,1991-02-10,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01088,1980-02-25,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01089,2003-03-09,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C01090,1981-08-17,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01091,1972-03-27,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01092,1967-07-03,"Man (Boy, if child)","Black, African American, or African",No,No
+C01093,1961-04-27,"Man (Boy, if child)",White,Data not collected,Yes
+C01094,1980-08-12,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C01095,2005-01-14,"Woman (Girl, if child)",White,No,No
+C01096,1972-01-13,"Woman (Girl, if child)",White,No,Yes
+C01097,1985-09-12,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C01098,2022-04-13,"Woman (Girl, if child)",White,No,No
+C01099,1969-02-12,"Woman (Girl, if child)",White,No,No
+C01100,1950-04-01,"Man (Boy, if child)","Black, African American, or African",No,No
+C01101,1993-06-04,"Woman (Girl, if child)",Multi-Racial,No,No
+C01102,1966-12-21,"Woman (Girl, if child)",White,No,No
+C01103,2011-06-26,"Man (Boy, if child)",White,No,Yes
+C01104,1963-03-05,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01105,1973-01-10,"Man (Boy, if child)",Multi-Racial,No,No
+C01106,1997-08-23,"Woman (Girl, if child)",White,No,No
+C01107,1994-03-25,"Woman (Girl, if child)",White,No,No
+C01108,1985-12-16,"Woman (Girl, if child)",White,No,Yes
+C01109,1979-08-20,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01110,2005-01-03,"Man (Boy, if child)",White,No,No
+C01111,1985-01-09,"Woman (Girl, if child)",White,No,No
+C01112,2002-04-27,"Woman (Girl, if child)",Multi-Racial,No,No
+C01113,2008-03-18,"Man (Boy, if child)",White,No,No
+C01114,1977-12-20,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01115,1986-09-14,"Man (Boy, if child)",White,No,Yes
+C01116,1988-02-25,"Man (Boy, if child)","Black, African American, or African",No,No
+C01117,2009-05-08,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01118,1992-05-04,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01119,1978-01-08,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",Yes,Yes
+C01120,2021-07-21,"Woman (Girl, if child)",Asian or Asian American,No,No
+C01121,1990-10-15,"Man (Boy, if child)",White,No,No
+C01122,1960-02-04,Non-Binary,White,No,Client doesn't know
+C01123,1996-08-20,"Man (Boy, if child)",Asian or Asian American,No,
+C01124,1971-09-01,"Woman (Girl, if child)",Multi-Racial,No,No
+C01125,1998-11-17,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01126,2004-10-08,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",Data not collected,No
+C01127,2006-12-05,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01128,1985-05-14,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C01129,1986-01-20,"Woman (Girl, if child)",Multi-Racial,Yes,Yes
+C01130,2004-06-08,"Woman (Girl, if child)",White,No,No
+C01131,1980-10-14,"Woman (Girl, if child)",Asian or Asian American,No,No
+C01132,1978-03-22,"Man (Boy, if child)",White,No,Yes
+C01133,1993-11-03,"Woman (Girl, if child)",White,No,Client doesn't know
+C01134,1971-09-12,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01135,1954-02-17,"Woman (Girl, if child)",White,No,No
+C01136,1979-09-17,"Woman (Girl, if child)",White,No,Yes
+C01137,1986-09-18,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C01138,1982-01-13,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01139,1989-08-02,"Man (Boy, if child)",White,No,No
+C01140,1992-11-13,"Woman (Girl, if child)",White,No,No
+C01141,1988-06-09,"Woman (Girl, if child)",White,No,No
+C01142,1984-12-01,"Man (Boy, if child)","Black, African American, or African",No,No
+C01143,1990-06-26,"Man (Boy, if child)",Multi-Racial,No,No
+C01144,1982-02-12,"Woman (Girl, if child)",White,No,Yes
+C01145,2003-04-24,"Man (Boy, if child)",White,No,Yes
+C01146,2020-11-21,"Woman (Girl, if child)",Multi-Racial,No,No
+C01147,1970-02-25,"Man (Boy, if child)",White,No,No
+C01148,1957-10-24,"Woman (Girl, if child)",White,No,Yes
+C01149,1971-06-05,"Man (Boy, if child)",Multi-Racial,No,
+C01150,1990-01-12,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01151,2021-09-11,"Woman (Girl, if child)",White,No,No
+C01152,1991-11-06,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01153,1996-11-15,"Man (Boy, if child)",White,No,Client doesn't know
+C01154,1998-12-16,"Man (Boy, if child)",White,No,No
+C01155,2011-11-06,"Woman (Girl, if child)",White,No,No
+C01156,1994-03-03,"Man (Boy, if child)","Black, African American, or African",No,No
+C01157,1992-12-25,"Man (Boy, if child)","Black, African American, or African",No,No
+C01158,2008-08-02,"Woman (Girl, if child)",White,No,No
+C01159,1977-05-07,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C01160,2002-01-26,"Man (Boy, if child)",Multi-Racial,No,No
+C01161,1988-04-02,"Man (Boy, if child)","Black, African American, or African",No,No
+C01162,1970-06-10,"Woman (Girl, if child)",White,Data not collected,Yes
+C01163,1954-09-13,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01164,1960-09-16,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01165,1980-05-02,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01166,1991-11-07,"Woman (Girl, if child)",Multi-Racial,No,No
+C01167,1986-05-12,"Man (Boy, if child)",White,No,Yes
+C01168,1974-01-28,"Woman (Girl, if child)",White,No,No
+C01169,1961-11-11,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01170,1999-05-04,Transgender,White,No,Yes
+C01171,1984-06-14,"Man (Boy, if child)",White,No,Yes
+C01172,2001-07-24,"Man (Boy, if child)",White,No,Client doesn't know
+C01173,1987-08-13,"Woman (Girl, if child)",White,No,
+C01174,1998-06-06,Questioning,"American Indian, Alaska Native, or Indigenous",No,Yes
+C01175,1985-08-23,"Woman (Girl, if child)",Multi-Racial,No,No
+C01176,1996-08-12,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01177,1990-09-09,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01178,1995-02-24,"Man (Boy, if child)",Multi-Racial,No,No
+C01179,1997-07-03,"Woman (Girl, if child)",White,No,No
+C01180,1998-07-20,"Man (Boy, if child)","Black, African American, or African",No,No
+C01181,1971-03-18,Transgender,"Black, African American, or African",No,Yes
+C01182,1957-05-11,"Woman (Girl, if child)",Asian or Asian American,No,
+C01183,1984-02-03,"Man (Boy, if child)","Black, African American, or African",No,No
+C01184,1998-06-22,"Woman (Girl, if child)",White,No,Yes
+C01185,1974-05-10,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01186,2015-08-20,"Woman (Girl, if child)",White,No,Yes
+C01187,1993-12-14,"Woman (Girl, if child)",White,Data not collected,Client doesn't know
+C01188,1996-03-23,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01189,1991-08-12,Transgender,Asian or Asian American,No,No
+C01190,1991-08-02,"Man (Boy, if child)","Black, African American, or African",No,No
+C01191,2020-12-28,"Man (Boy, if child)","Black, African American, or African",No,No
+C01192,1992-06-20,"Woman (Girl, if child)",Multi-Racial,No,No
+C01193,1992-07-09,"Man (Boy, if child)",White,No,Yes
+C01194,2023-11-26,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01195,2008-01-03,"Woman (Girl, if child)",White,No,No
+C01196,1998-11-21,"Man (Boy, if child)","Black, African American, or African",No,Client doesn't know
+C01197,1990-07-12,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01198,1981-09-26,"Man (Boy, if child)","Black, African American, or African",No,No
+C01199,1987-12-22,"Man (Boy, if child)","Black, African American, or African",No,No
+C01200,2008-03-01,"Man (Boy, if child)",White,No,No
+C01201,1962-03-28,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01202,1960-10-22,"Man (Boy, if child)",Multi-Racial,No,No
+C01203,1962-08-02,"Man (Boy, if child)",White,No,Yes
+C01204,1982-03-03,"Woman (Girl, if child)",White,No,Yes
+C01205,1972-04-25,"Man (Boy, if child)","Black, African American, or African",No,No
+C01206,1989-11-12,"Man (Boy, if child)",White,Yes,No
+C01207,1981-06-13,"Woman (Girl, if child)",White,No,Yes
+C01208,1981-10-02,"Man (Boy, if child)",White,No,Yes
+C01209,2000-10-05,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01210,1995-11-15,"Man (Boy, if child)",White,No,Yes
+C01211,2006-06-12,"Woman (Girl, if child)",White,No,No
+C01212,1974-08-25,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01213,1985-02-19,Questioning,Multi-Racial,No,No
+C01214,1985-03-17,"Man (Boy, if child)",Asian or Asian American,Data not collected,No
+C01215,1995-06-13,"Man (Boy, if child)",White,No,No
+C01216,1982-06-21,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01217,1974-05-08,"Woman (Girl, if child)",White,No,No
+C01218,1979-02-01,"Man (Boy, if child)",White,No,Yes
+C01219,1969-12-06,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C01220,1996-08-17,"Man (Boy, if child)",White,No,Yes
+C01221,1975-07-18,"Man (Boy, if child)",White,No,No
+C01222,1989-02-09,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C01223,1984-05-23,"Man (Boy, if child)",White,Yes,No
+C01224,2004-08-07,"Man (Boy, if child)",Multi-Racial,No,No
+C01225,1967-10-10,"Man (Boy, if child)","Black, African American, or African",No,No
+C01226,1993-12-16,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01227,1996-04-04,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01228,2004-03-28,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01229,2005-02-15,"Woman (Girl, if child)",White,No,Yes
+C01230,1989-03-23,"Man (Boy, if child)",Multi-Racial,No,No
+C01231,2004-08-03,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01232,1991-11-28,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01233,1981-06-22,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01234,1990-06-23,"Woman (Girl, if child)",White,No,No
+C01235,1974-02-18,Transgender,Multi-Racial,No,Yes
+C01236,1969-09-10,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01237,2007-05-28,"Man (Boy, if child)",White,No,Yes
+C01238,1988-03-23,"Woman (Girl, if child)",Multi-Racial,No,No
+C01239,1999-12-23,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01240,1980-11-06,"Man (Boy, if child)",White,No,No
+C01241,1988-06-17,"Man (Boy, if child)","Black, African American, or African",Data not collected,Yes
+C01242,2013-04-04,"Woman (Girl, if child)",White,No,No
+C01243,2001-04-26,"Man (Boy, if child)",White,No,Yes
+C01244,2000-03-08,"Man (Boy, if child)",White,No,No
+C01245,1993-08-01,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01246,2012-06-18,"Man (Boy, if child)","Black, African American, or African",No,Client doesn't know
+C01247,2001-10-12,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01248,2003-08-26,"Woman (Girl, if child)",White,No,Yes
+C01249,1976-09-05,Questioning,White,No,No
+C01250,1998-10-03,"Man (Boy, if child)",White,Yes,
+C01251,1996-02-10,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01252,1985-07-23,"Man (Boy, if child)",White,Yes,Yes
+C01253,1987-12-16,Non-Binary,Multi-Racial,No,Yes
+C01254,1987-09-14,"Man (Boy, if child)",White,No,Yes
+C01255,1977-07-27,"Man (Boy, if child)",White,No,No
+C01256,1986-10-03,"Man (Boy, if child)",White,No,No
+C01257,1991-03-11,"Man (Boy, if child)",White,No,No
+C01258,1971-11-03,"Woman (Girl, if child)","Black, African American, or African",No,Client doesn't know
+C01259,1967-08-15,"Woman (Girl, if child)",White,No,No
+C01260,1984-11-17,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01261,1967-06-05,"Man (Boy, if child)","Black, African American, or African",No,No
+C01262,1988-09-21,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01263,1976-10-06,"Man (Boy, if child)",Multi-Racial,No,No
+C01264,2007-03-14,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01265,2011-09-28,"Man (Boy, if child)",Multi-Racial,Yes,
+C01266,2000-01-27,"Man (Boy, if child)",White,No,Yes
+C01267,1972-02-17,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01268,1990-03-10,"Woman (Girl, if child)","Black, African American, or African",Yes,No
+C01269,2007-03-06,"Man (Boy, if child)","Black, African American, or African",No,No
+C01270,2014-06-23,"Woman (Girl, if child)",White,No,Yes
+C01271,1963-04-12,"Woman (Girl, if child)","Black, African American, or African",Data not collected,No
+C01272,2016-09-10,"Woman (Girl, if child)",White,No,No
+C01273,1988-02-09,"Man (Boy, if child)",Multi-Racial,No,No
+C01274,1992-04-21,"Woman (Girl, if child)",Multi-Racial,No,No
+C01275,1973-09-09,"Man (Boy, if child)",White,No,No
+C01276,1988-03-21,"Woman (Girl, if child)",White,No,No
+C01277,1994-05-20,"Man (Boy, if child)","Black, African American, or African",No,No
+C01278,2008-09-03,Non-Binary,"Black, African American, or African",Data not collected,Yes
+C01279,1981-09-21,"Man (Boy, if child)",White,No,No
+C01280,2004-03-19,"Man (Boy, if child)",White,No,No
+C01281,1976-10-05,Questioning,Multi-Racial,No,No
+C01282,1992-03-22,"Man (Boy, if child)","Black, African American, or African",No,No
+C01283,2007-10-24,"Man (Boy, if child)","Black, African American, or African",No,Client doesn't know
+C01284,1976-10-11,"Man (Boy, if child)","Black, African American, or African",No,No
+C01285,2005-10-02,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01286,1979-01-03,"Man (Boy, if child)",White,No,No
+C01287,1971-01-21,"Woman (Girl, if child)",Multi-Racial,No,No
+C01288,1973-10-09,"Man (Boy, if child)",White,No,No
+C01289,2026-11-07,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01290,2004-10-14,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01291,2007-10-21,"Man (Boy, if child)",White,No,No
+C01292,1982-01-16,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C01293,1999-11-18,"Man (Boy, if child)",White,No,No
+C01294,1986-05-21,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01295,1975-05-16,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C01296,2000-04-26,"Man (Boy, if child)",White,No,Yes
+C01297,1988-11-13,"Woman (Girl, if child)",White,No,Yes
+C01298,1980-05-15,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01299,1993-02-23,"Woman (Girl, if child)",White,No,Yes
+C01300,1971-01-06,"Woman (Girl, if child)",White,No,No
+C01301,2016-08-14,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01302,1975-08-15,"Man (Boy, if child)","Black, African American, or African",No,No
+C01303,1965-04-11,"Woman (Girl, if child)",Multi-Racial,Yes,No
+C01304,1998-10-05,"Man (Boy, if child)",White,No,Yes
+C01305,1988-06-28,Questioning,"Black, African American, or African",Yes,No
+C01306,2009-12-11,"Man (Boy, if child)",Multi-Racial,No,Client doesn't know
+C01307,2001-12-28,"Man (Boy, if child)",White,No,No
+C01308,1985-06-13,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01309,2003-03-25,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01310,1977-06-17,"Woman (Girl, if child)",Multi-Racial,No,No
+C01311,1990-09-04,"Man (Boy, if child)",White,No,Yes
+C01312,1999-06-08,"Man (Boy, if child)","Black, African American, or African",No,
+C01313,1991-08-04,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01314,1981-05-15,"Woman (Girl, if child)",White,No,No
+C01315,1993-04-05,"Man (Boy, if child)","Black, African American, or African",No,No
+C01316,1982-02-02,"Man (Boy, if child)",Multi-Racial,No,No
+C01317,1964-05-13,"Man (Boy, if child)",White,Data not collected,No
+C01318,1964-10-14,"Man (Boy, if child)",White,No,Yes
+C01319,1994-04-28,"Woman (Girl, if child)",White,No,No
+C01320,1999-03-27,"Woman (Girl, if child)",White,No,Yes
+C01321,2008-06-19,"Woman (Girl, if child)",Multi-Racial,No,No
+C01322,2006-12-11,"Woman (Girl, if child)",Multi-Racial,No,No
+C01323,1967-04-25,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01324,2021-03-16,"Woman (Girl, if child)",White,No,No
+C01325,1992-09-15,"Woman (Girl, if child)",White,No,No
+C01326,1988-08-10,"Man (Boy, if child)",White,No,No
+C01327,2007-08-01,Transgender,White,No,No
+C01328,1988-02-13,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01329,1948-09-15,"Man (Boy, if child)",White,No,Yes
+C01330,1989-04-07,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01331,1992-10-12,"Woman (Girl, if child)",White,No,No
+C01332,1986-01-02,Questioning,"Black, African American, or African",No,No
+C01333,1988-05-16,"Man (Boy, if child)","Black, African American, or African",No,No
+C01334,1995-10-27,"Man (Boy, if child)",Multi-Racial,No,No
+C01335,1968-11-22,Non-Binary,"Black, African American, or African",No,No
+C01336,2018-08-10,Questioning,White,No,No
+C01337,1978-09-01,Non-Binary,Native Hawaiian or Pacific Islander,No,No
+C01338,2014-02-14,"Man (Boy, if child)",Multi-Racial,No,No
+C01339,1980-03-09,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01340,2026-12-12,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01341,1994-07-12,"Man (Boy, if child)","Black, African American, or African",No,
+C01342,1990-01-13,"Man (Boy, if child)",Multi-Racial,No,No
+C01343,1999-01-19,"Man (Boy, if child)",White,No,Yes
+C01344,1982-09-07,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01345,1963-06-18,"Woman (Girl, if child)",White,No,No
+C01346,2006-05-03,Transgender,Multi-Racial,No,No
+C01347,1985-07-17,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01348,2013-08-25,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01349,2005-09-09,"Woman (Girl, if child)",White,No,No
+C01350,1961-10-22,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01351,1964-10-04,"Man (Boy, if child)",Multi-Racial,No,No
+C01352,1972-03-04,Transgender,Multi-Racial,No,Yes
+C01353,1995-07-12,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01354,2013-06-18,"Woman (Girl, if child)","Black, African American, or African",Yes,No
+C01355,1971-06-25,"Woman (Girl, if child)",Asian or Asian American,Yes,No
+C01356,1973-03-07,"Man (Boy, if child)",Multi-Racial,No,No
+C01357,2006-10-17,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01358,1987-07-17,"Man (Boy, if child)",White,No,No
+C01359,1991-01-02,"Man (Boy, if child)",White,No,No
+C01360,1998-01-05,"Man (Boy, if child)",White,No,No
+C01361,1975-12-11,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C01362,1992-08-17,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C01363,2005-08-05,"Woman (Girl, if child)",Asian or Asian American,No,No
+C01364,1970-10-17,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01365,2001-03-11,"Woman (Girl, if child)",White,No,Yes
+C01366,2004-10-11,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01367,1999-03-13,"Man (Boy, if child)",White,No,No
+C01368,1995-10-24,"Woman (Girl, if child)",White,No,No
+C01369,1988-05-19,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,No
+C01370,1974-06-17,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01371,1951-09-18,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01372,2005-08-23,"Man (Boy, if child)",White,No,Yes
+C01373,1995-10-10,"Woman (Girl, if child)",White,No,Yes
+C01374,1998-08-27,"Woman (Girl, if child)",Multi-Racial,No,No
+C01375,1991-01-12,"Man (Boy, if child)","Black, African American, or African",No,Client doesn't know
+C01376,1981-06-22,Transgender,Multi-Racial,No,No
+C01377,1994-02-14,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01378,1966-10-10,"Woman (Girl, if child)",White,No,No
+C01379,1980-12-28,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01380,1983-12-21,"Man (Boy, if child)",Asian or Asian American,No,No
+C01381,2000-01-20,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01382,1979-08-09,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,No
+C01383,1976-11-26,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01384,2004-10-19,"Woman (Girl, if child)",White,No,No
+C01385,1993-04-24,"Woman (Girl, if child)",Multi-Racial,Data not collected,Yes
+C01386,2014-01-19,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C01387,1992-08-06,"Woman (Girl, if child)",White,No,Yes
+C01388,1990-09-21,"Man (Boy, if child)",White,No,Yes
+C01389,2011-12-20,Questioning,White,Data not collected,No
+C01390,1967-07-05,"Woman (Girl, if child)",Multi-Racial,No,No
+C01391,2004-11-08,"Woman (Girl, if child)",White,Yes,No
+C01392,2004-01-19,"Woman (Girl, if child)",White,Data not collected,Yes
+C01393,2003-12-04,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01394,1971-04-01,"Woman (Girl, if child)",Multi-Racial,No,Client doesn't know
+C01395,1990-08-11,"Woman (Girl, if child)",Multi-Racial,No,No
+C01396,1963-07-05,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C01397,1997-07-23,"Man (Boy, if child)",White,No,No
+C01398,1993-04-14,"Woman (Girl, if child)",White,No,Yes
+C01399,1990-09-25,"Man (Boy, if child)","Black, African American, or African",No,No
+C01400,1994-10-16,"Man (Boy, if child)","Black, African American, or African",No,No
+C01401,1999-12-24,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01402,2022-01-23,"Woman (Girl, if child)",White,No,No
+C01403,1962-03-17,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01404,1992-04-18,"Man (Boy, if child)","Black, African American, or African",Data not collected,Yes
+C01405,1995-06-22,"Man (Boy, if child)",White,No,No
+C01406,1997-08-17,"Woman (Girl, if child)",White,No,Yes
+C01407,1990-07-11,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01408,1996-03-15,"Man (Boy, if child)",White,No,Yes
+C01409,1960-09-11,"Woman (Girl, if child)",Multi-Racial,No,No
+C01410,1988-09-12,"Woman (Girl, if child)",White,No,No
+C01411,1977-11-25,"Man (Boy, if child)",White,No,Yes
+C01412,1994-12-22,"Woman (Girl, if child)",White,No,Yes
+C01413,1994-11-26,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01414,2007-12-09,"Woman (Girl, if child)",White,No,Yes
+C01415,1988-10-16,"Woman (Girl, if child)",White,No,Yes
+C01416,1975-04-08,"Man (Boy, if child)",White,No,No
+C01417,1982-05-18,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C01418,1989-05-08,"Man (Boy, if child)",White,No,No
+C01419,1974-05-25,"Woman (Girl, if child)",White,No,Yes
+C01420,2014-05-23,"Man (Boy, if child)",Multi-Racial,No,No
+C01421,1970-04-23,"Woman (Girl, if child)",White,No,Yes
+C01422,1982-12-16,"Man (Boy, if child)","Black, African American, or African",No,Client doesn't know
+C01423,2001-06-16,"Man (Boy, if child)",White,No,No
+C01424,1996-06-18,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C01425,1990-12-09,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01426,1998-05-04,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01427,2020-10-22,"Woman (Girl, if child)",White,No,No
+C01428,1987-09-13,"Man (Boy, if child)",White,No,No
+C01429,2019-07-27,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01430,2006-06-25,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C01431,1988-03-10,Transgender,Multi-Racial,No,No
+C01432,1975-01-10,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01433,1993-12-03,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01434,1986-06-15,"Man (Boy, if child)",Multi-Racial,No,
+C01435,1992-11-09,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01436,1964-12-16,"Woman (Girl, if child)",White,Yes,No
+C01437,1973-04-07,"Man (Boy, if child)",White,No,Yes
+C01438,1979-09-09,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01439,1977-09-23,"Man (Boy, if child)",Multi-Racial,No,No
+C01440,1986-05-05,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",Data not collected,Yes
+C01441,1980-02-20,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01442,2003-12-19,"Man (Boy, if child)",Asian or Asian American,No,No
+C01443,1993-04-08,"Man (Boy, if child)",White,No,No
+C01444,1987-01-22,"Woman (Girl, if child)",Asian or Asian American,No,No
+C01445,1994-09-08,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01446,1996-11-08,"Man (Boy, if child)",White,No,Yes
+C01447,1991-01-04,"Man (Boy, if child)",White,No,No
+C01448,1988-07-11,"Woman (Girl, if child)",White,No,No
+C01449,1986-12-16,"Man (Boy, if child)",White,Yes,Yes
+C01450,1974-02-22,"Woman (Girl, if child)",Multi-Racial,Yes,
+C01451,1983-03-01,Questioning,White,No,Yes
+C01452,1984-09-06,"Man (Boy, if child)","Black, African American, or African",Yes,Yes
+C01453,1987-07-21,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01454,1998-08-16,"Woman (Girl, if child)","Black, African American, or African",Data not collected,No
+C01455,1992-11-07,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01456,1990-05-11,"Man (Boy, if child)",White,No,No
+C01457,1981-05-21,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01458,1964-01-25,"Man (Boy, if child)",White,No,No
+C01459,1979-02-21,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01460,1977-10-08,"Man (Boy, if child)","Black, African American, or African",No,No
+C01461,1979-09-24,"Man (Boy, if child)","Black, African American, or African",No,No
+C01462,1993-12-28,"Man (Boy, if child)",Multi-Racial,No,No
+C01463,2002-01-06,"Man (Boy, if child)",Multi-Racial,No,No
+C01464,1987-07-27,Questioning,Multi-Racial,No,No
+C01465,2004-03-02,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01466,1979-07-26,"Man (Boy, if child)",Multi-Racial,No,No
+C01467,2010-08-06,"Man (Boy, if child)",White,No,No
+C01468,1998-12-28,"Man (Boy, if child)","Black, African American, or African",No,No
+C01469,1946-05-02,"Woman (Girl, if child)",White,No,Yes
+C01470,1994-01-10,Transgender,Multi-Racial,Yes,No
+C01471,2011-10-20,"Woman (Girl, if child)",White,No,No
+C01472,2012-02-11,Non-Binary,"Black, African American, or African",No,No
+C01473,1992-05-15,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01474,1969-11-18,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01475,1982-09-16,"Man (Boy, if child)",White,No,No
+C01476,1991-03-28,"Woman (Girl, if child)",White,No,No
+C01477,1981-09-15,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01478,1990-05-07,"Woman (Girl, if child)",Multi-Racial,No,No
+C01479,1979-02-11,Non-Binary,White,No,No
+C01480,1986-03-24,"Woman (Girl, if child)",White,No,No
+C01481,2009-08-21,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",Data not collected,No
+C01482,1980-05-23,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01483,1987-03-01,"Woman (Girl, if child)",White,No,No
+C01484,1976-12-11,"Man (Boy, if child)",Multi-Racial,No,No
+C01485,1981-05-19,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01486,1971-11-25,"Man (Boy, if child)",Multi-Racial,No,No
+C01487,1996-04-06,"Woman (Girl, if child)",Asian or Asian American,No,No
+C01488,1989-10-28,"Man (Boy, if child)",White,No,No
+C01489,1965-11-13,"Man (Boy, if child)",White,Data not collected,No
+C01490,1979-07-17,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C01491,1998-06-03,"Woman (Girl, if child)",White,Yes,No
+C01492,1956-07-22,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01493,1982-02-06,"Woman (Girl, if child)",White,No,No
+C01494,1993-03-16,"Woman (Girl, if child)",Asian or Asian American,Data not collected,Yes
+C01495,1984-06-08,"Woman (Girl, if child)","Black, African American, or African",Yes,No
+C01496,2001-01-09,"Man (Boy, if child)","Black, African American, or African",No,No
+C01497,1990-07-08,"Man (Boy, if child)","Black, African American, or African",No,No
+C01498,1970-08-25,"Man (Boy, if child)",White,No,Yes
+C01499,2024-05-11,"Woman (Girl, if child)",White,No,Yes
+C01500,1997-05-19,"Man (Boy, if child)","Black, African American, or African",No,No
+C01501,1987-12-19,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01502,1972-01-09,"Man (Boy, if child)",White,No,No
+C01503,1989-11-12,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01504,1987-12-08,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",Data not collected,No
+C01505,2008-01-22,"Man (Boy, if child)",White,No,Yes
+C01506,1987-02-15,"Man (Boy, if child)",White,No,Client doesn't know
+C01507,1986-05-06,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01508,2003-07-22,"Man (Boy, if child)","Black, African American, or African",No,Client doesn't know
+C01509,1988-09-23,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01510,1994-05-23,"Man (Boy, if child)",Multi-Racial,No,No
+C01511,1999-02-21,"Woman (Girl, if child)",White,No,Yes
+C01512,1971-05-12,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01513,1981-10-08,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01514,1992-04-05,"Man (Boy, if child)",White,No,Yes
+C01515,1989-08-05,"Man (Boy, if child)",White,No,No
+C01516,1997-08-24,Transgender,White,No,
+C01517,2003-10-12,"Man (Boy, if child)",White,No,No
+C01518,2017-07-23,"Man (Boy, if child)","Black, African American, or African",No,No
+C01519,1976-09-16,"Woman (Girl, if child)",White,No,No
+C01520,1984-09-26,"Man (Boy, if child)",White,No,No
+C01521,1981-11-27,"Man (Boy, if child)",Multi-Racial,No,Client doesn't know
+C01522,1985-04-25,"Man (Boy, if child)","Black, African American, or African",No,No
+C01523,1985-04-22,"Man (Boy, if child)",Multi-Racial,Yes,Yes
+C01524,2009-10-28,"Man (Boy, if child)","Black, African American, or African",No,No
+C01525,1992-02-17,"Man (Boy, if child)",Multi-Racial,Data not collected,No
+C01526,1990-08-17,"Man (Boy, if child)","Black, African American, or African",No,No
+C01527,1977-12-12,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01528,1989-02-19,"Woman (Girl, if child)",White,No,No
+C01529,1981-02-02,"Woman (Girl, if child)",White,No,No
+C01530,1999-09-17,"Man (Boy, if child)",White,No,No
+C01531,2026-04-19,Questioning,"Black, African American, or African",No,No
+C01532,1984-09-05,"Man (Boy, if child)",Multi-Racial,No,No
+C01533,1995-03-11,"Woman (Girl, if child)",White,No,No
+C01534,2001-09-15,Non-Binary,Multi-Racial,No,No
+C01535,2000-02-22,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01536,1996-04-23,"Man (Boy, if child)",Multi-Racial,No,No
+C01537,1996-10-16,"Man (Boy, if child)","Black, African American, or African",No,No
+C01538,1985-02-17,"Woman (Girl, if child)",Multi-Racial,No,No
+C01539,1979-08-26,Questioning,"Black, African American, or African",Data not collected,No
+C01540,1993-01-15,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01541,2000-03-17,"Woman (Girl, if child)","Black, African American, or African",Data not collected,No
+C01542,1965-07-15,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C01543,1993-10-02,"Man (Boy, if child)",White,Yes,No
+C01544,2007-09-15,Non-Binary,White,No,Yes
+C01545,1972-11-26,"Woman (Girl, if child)",White,No,No
+C01546,1983-05-24,"Woman (Girl, if child)",White,No,No
+C01547,1986-01-13,"Man (Boy, if child)",Multi-Racial,No,No
+C01548,2000-05-27,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01549,1954-01-24,"Woman (Girl, if child)",White,Yes,No
+C01550,2001-04-19,"Man (Boy, if child)","Black, African American, or African",No,No
+C01551,1995-02-02,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01552,1982-07-12,"Woman (Girl, if child)",Asian or Asian American,No,No
+C01553,2018-12-03,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01554,2011-09-02,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01555,1998-02-16,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01556,1992-01-10,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01557,2019-07-06,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01558,2008-03-25,"Woman (Girl, if child)",White,Data not collected,Yes
+C01559,1977-11-24,"Man (Boy, if child)",Multi-Racial,No,No
+C01560,1982-11-14,"Man (Boy, if child)",White,No,No
+C01561,2001-06-13,"Man (Boy, if child)",Multi-Racial,Yes,No
+C01562,1997-08-28,"Man (Boy, if child)",White,No,No
+C01563,2007-07-13,"Man (Boy, if child)",Multi-Racial,No,No
+C01564,1962-02-22,"Woman (Girl, if child)",White,No,No
+C01565,2008-11-28,"Woman (Girl, if child)",Multi-Racial,No,No
+C01566,1995-09-05,"Woman (Girl, if child)",White,No,No
+C01567,1991-11-28,"Man (Boy, if child)",White,No,No
+C01568,1992-06-04,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01569,1964-03-18,"Man (Boy, if child)",White,No,No
+C01570,1983-07-17,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01571,1986-03-24,"Man (Boy, if child)",Asian or Asian American,No,No
+C01572,2014-04-27,"Man (Boy, if child)",White,No,No
+C01573,1968-01-25,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01574,2024-01-10,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01575,2013-08-22,"Woman (Girl, if child)",White,No,No
+C01576,1992-12-18,"Woman (Girl, if child)",White,No,No
+C01577,1976-07-18,"Man (Boy, if child)",White,No,Yes
+C01578,2002-07-27,"Woman (Girl, if child)",White,No,Yes
+C01579,1991-04-08,"Man (Boy, if child)",Multi-Racial,No,No
+C01580,1990-08-12,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01581,1982-03-09,"Woman (Girl, if child)",White,No,Yes
+C01582,1991-04-24,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C01583,1982-02-02,"Man (Boy, if child)",Multi-Racial,No,No
+C01584,2005-11-14,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01585,1996-10-25,"Woman (Girl, if child)",White,No,Yes
+C01586,1987-01-08,"Woman (Girl, if child)",White,No,Yes
+C01587,1982-04-03,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01588,2003-02-20,Transgender,Asian or Asian American,No,Yes
+C01589,1965-01-15,"Man (Boy, if child)",Multi-Racial,No,No
+C01590,1989-10-22,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01591,2005-12-28,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01592,2010-01-08,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01593,2006-12-02,"Man (Boy, if child)",Asian or Asian American,No,No
+C01594,1976-07-15,Non-Binary,Multi-Racial,No,Yes
+C01595,1966-04-18,"Man (Boy, if child)",White,No,Yes
+C01596,1985-04-25,"Woman (Girl, if child)",White,No,No
+C01597,2002-01-05,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01598,1992-09-10,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01599,2018-04-27,"Woman (Girl, if child)",White,No,No
+C01600,1969-12-19,"Man (Boy, if child)","Black, African American, or African",No,Client doesn't know
+C01601,1971-06-19,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01602,1989-10-25,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01603,1969-11-27,"Man (Boy, if child)",White,No,No
+C01604,1993-06-08,"Woman (Girl, if child)",Multi-Racial,Data not collected,No
+C01605,1978-05-05,"Man (Boy, if child)",Multi-Racial,No,No
+C01606,1996-11-17,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01607,2002-04-14,"Man (Boy, if child)",Asian or Asian American,No,No
+C01608,1975-05-09,"Man (Boy, if child)",White,No,No
+C01609,1979-01-18,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01610,1971-10-24,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01611,1999-03-21,"Man (Boy, if child)","Black, African American, or African",No,Client doesn't know
+C01612,1988-11-14,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01613,2013-09-16,Transgender,White,No,No
+C01614,1962-01-12,"Man (Boy, if child)",White,No,Client doesn't know
+C01615,1978-11-22,Questioning,White,No,No
+C01616,1992-07-26,"Woman (Girl, if child)",Multi-Racial,No,No
+C01617,1985-09-11,"Woman (Girl, if child)",White,No,Yes
+C01618,2018-12-14,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01619,1977-07-05,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01620,2006-05-13,"Woman (Girl, if child)",Asian or Asian American,No,No
+C01621,2012-03-25,"Woman (Girl, if child)",White,No,Yes
+C01622,1982-09-16,"Woman (Girl, if child)",Asian or Asian American,No,No
+C01623,1985-04-28,"Man (Boy, if child)",White,No,No
+C01624,2004-04-10,"Woman (Girl, if child)",White,No,No
+C01625,1972-12-05,"Woman (Girl, if child)",White,No,Yes
+C01626,1990-08-02,"Man (Boy, if child)","Black, African American, or African",No,No
+C01627,1990-09-14,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C01628,1970-07-18,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01629,1993-09-05,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01630,1981-07-08,"Woman (Girl, if child)",White,No,No
+C01631,1972-05-07,"Woman (Girl, if child)",White,No,No
+C01632,2014-06-21,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01633,1984-02-15,Transgender,"Black, African American, or African",No,Yes
+C01634,1990-06-03,"Woman (Girl, if child)",White,Yes,
+C01635,2024-09-24,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01636,1987-04-02,"Woman (Girl, if child)",White,No,No
+C01637,1990-05-13,Transgender,White,No,No
+C01638,1995-11-20,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01639,2007-10-02,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01640,1993-02-07,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C01641,2005-10-24,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01642,2021-11-18,"Woman (Girl, if child)",White,No,No
+C01643,1994-04-16,"Man (Boy, if child)",White,No,No
+C01644,1984-04-28,"Man (Boy, if child)",White,No,No
+C01645,1995-06-10,"Man (Boy, if child)","Black, African American, or African",No,No
+C01646,1964-01-07,"Woman (Girl, if child)",White,No,No
+C01647,1974-04-24,"Man (Boy, if child)",White,No,No
+C01648,2016-02-24,Non-Binary,Asian or Asian American,No,No
+C01649,1993-08-08,"Woman (Girl, if child)",Multi-Racial,No,No
+C01650,1987-12-20,Questioning,White,No,Yes
+C01651,1995-12-07,"Woman (Girl, if child)",White,No,No
+C01652,1996-07-08,"Woman (Girl, if child)",Multi-Racial,No,No
+C01653,1983-09-11,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01654,1985-05-13,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C01655,1978-08-18,"Man (Boy, if child)","Black, African American, or African",No,No
+C01656,1990-11-12,"Man (Boy, if child)",White,No,Yes
+C01657,1981-05-09,"Man (Boy, if child)","Black, African American, or African",No,No
+C01658,1969-06-17,"Woman (Girl, if child)",White,No,No
+C01659,1991-08-15,"Man (Boy, if child)",White,No,No
+C01660,1965-02-26,"Man (Boy, if child)",Multi-Racial,Yes,Yes
+C01661,2019-12-16,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01662,1980-06-07,"Man (Boy, if child)",White,No,No
+C01663,1997-06-11,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",Yes,Yes
+C01664,1990-07-02,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01665,1987-10-28,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01666,1996-04-24,"Man (Boy, if child)",White,No,Yes
+C01667,2001-03-01,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C01668,1993-05-18,Questioning,"Black, African American, or African",No,No
+C01669,1981-10-19,"Man (Boy, if child)",White,No,No
+C01670,1968-12-14,"Woman (Girl, if child)",White,No,No
+C01671,1997-05-05,"Woman (Girl, if child)",Multi-Racial,No,No
+C01672,1977-04-11,"Man (Boy, if child)",Multi-Racial,No,No
+C01673,1975-04-13,"Woman (Girl, if child)",White,No,No
+C01674,1979-10-27,"Woman (Girl, if child)",White,No,No
+C01675,1984-04-16,Transgender,White,Yes,Yes
+C01676,1995-09-21,"Woman (Girl, if child)",Multi-Racial,No,No
+C01677,1983-11-11,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01678,2010-05-25,"Woman (Girl, if child)",Asian or Asian American,No,No
+C01679,1991-08-24,"Woman (Girl, if child)",White,No,No
+C01680,1989-11-24,"Man (Boy, if child)",White,No,No
+C01681,1976-08-15,"Woman (Girl, if child)",White,No,Yes
+C01682,2000-03-24,"Woman (Girl, if child)",White,No,No
+C01683,1996-06-06,"Woman (Girl, if child)",White,No,No
+C01684,1976-03-24,"Woman (Girl, if child)",White,No,No
+C01685,1969-09-16,"Man (Boy, if child)",White,No,Yes
+C01686,1987-03-18,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,No,Client doesn't know
+C01687,1977-11-02,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01688,1989-09-02,"Man (Boy, if child)","Black, African American, or African",No,No
+C01689,1992-02-27,"Woman (Girl, if child)",White,No,Client doesn't know
+C01690,1985-11-02,"Man (Boy, if child)",White,No,No
+C01691,2003-01-14,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01692,2012-03-27,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01693,2011-11-08,"Man (Boy, if child)",Multi-Racial,No,No
+C01694,1985-02-23,"Man (Boy, if child)",White,No,No
+C01695,1982-03-01,Non-Binary,Asian or Asian American,No,Client doesn't know
+C01696,2012-04-17,"Woman (Girl, if child)","Black, African American, or African",Yes,No
+C01697,1983-08-12,"Man (Boy, if child)","Black, African American, or African",No,No
+C01698,1977-01-20,"Woman (Girl, if child)",White,No,Yes
+C01699,2003-11-22,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01700,1994-10-16,"Woman (Girl, if child)",White,No,Yes
+C01701,1993-11-16,"Woman (Girl, if child)",Multi-Racial,No,No
+C01702,2003-01-01,"Man (Boy, if child)",White,No,No
+C01703,1978-09-18,"Woman (Girl, if child)",Multi-Racial,No,No
+C01704,1988-07-01,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01705,2005-01-17,"Man (Boy, if child)",White,No,Yes
+C01706,2007-12-09,"Man (Boy, if child)","Black, African American, or African",No,No
+C01707,2001-09-10,"Man (Boy, if child)",Multi-Racial,No,No
+C01708,1968-01-17,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01709,1968-12-22,"Man (Boy, if child)",White,No,No
+C01710,1971-07-26,"Woman (Girl, if child)",White,No,No
+C01711,2005-03-04,"Man (Boy, if child)","Black, African American, or African",No,No
+C01712,1988-02-17,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01713,1976-03-08,"Man (Boy, if child)",White,No,Yes
+C01714,1992-04-20,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01715,1968-09-09,"Man (Boy, if child)",White,No,No
+C01716,1960-06-09,"Man (Boy, if child)",White,No,No
+C01717,1973-07-03,"Woman (Girl, if child)",White,No,No
+C01718,1977-06-13,"Man (Boy, if child)",White,No,Yes
+C01719,1988-08-19,Non-Binary,"American Indian, Alaska Native, or Indigenous",No,Yes
+C01720,2024-04-23,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,No,No
+C01721,1979-04-10,"Man (Boy, if child)","Black, African American, or African",No,No
+C01722,1979-11-27,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",Data not collected,No
+C01723,1979-02-21,"Man (Boy, if child)",White,No,No
+C01724,1954-11-25,Non-Binary,"Black, African American, or African",Yes,No
+C01725,1980-01-03,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01726,2014-07-13,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01727,1959-07-18,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01728,1978-08-02,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01729,2004-11-01,"Man (Boy, if child)",White,No,No
+C01730,1976-12-06,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01731,1989-02-16,"Man (Boy, if child)",Asian or Asian American,No,No
+C01732,2005-07-21,"Woman (Girl, if child)",Multi-Racial,No,No
+C01733,2014-06-19,Questioning,White,No,No
+C01734,1976-02-17,"Woman (Girl, if child)",White,No,No
+C01735,1968-01-08,"Woman (Girl, if child)",Multi-Racial,No,No
+C01736,1988-04-28,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01737,1988-12-19,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01738,1979-08-09,"Man (Boy, if child)",White,No,Yes
+C01739,1996-01-03,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C01740,1984-11-09,"Woman (Girl, if child)",Asian or Asian American,No,No
+C01741,2005-09-19,"Man (Boy, if child)",White,No,Yes
+C01742,1990-11-02,"Man (Boy, if child)",Asian or Asian American,Yes,Yes
+C01743,1996-03-28,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01744,1998-06-01,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01745,1981-04-19,"Man (Boy, if child)",White,No,No
+C01746,1991-03-25,"Woman (Girl, if child)",White,No,No
+C01747,1975-12-27,"Woman (Girl, if child)",Multi-Racial,Yes,No
+C01748,1985-07-03,"Woman (Girl, if child)",White,No,No
+C01749,1995-05-06,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01750,1968-10-08,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01751,1974-10-27,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01752,1973-07-22,"Man (Boy, if child)",White,No,Yes
+C01753,2011-09-11,"Man (Boy, if child)",White,No,Yes
+C01754,1989-07-25,"Man (Boy, if child)","Black, African American, or African",No,No
+C01755,1992-12-05,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01756,2012-12-24,"Man (Boy, if child)","Black, African American, or African",No,Client doesn't know
+C01757,1992-02-17,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01758,1989-12-12,Questioning,Multi-Racial,Data not collected,Yes
+C01759,2005-01-04,"Man (Boy, if child)",White,No,No
+C01760,1971-07-08,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01761,1994-02-11,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01762,2005-10-25,"Man (Boy, if child)",White,No,No
+C01763,1983-10-20,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01764,2014-07-25,"Woman (Girl, if child)",Multi-Racial,No,No
+C01765,1985-06-01,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01766,2004-11-09,"Woman (Girl, if child)",White,No,No
+C01767,1987-08-16,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01768,1990-04-12,"Woman (Girl, if child)","Black, African American, or African",No,Client doesn't know
+C01769,1993-09-13,"Man (Boy, if child)",Asian or Asian American,No,No
+C01770,1989-07-06,"Woman (Girl, if child)",White,No,Yes
+C01771,1971-11-19,"Man (Boy, if child)",White,No,No
+C01772,1974-11-13,Non-Binary,White,No,No
+C01773,1998-02-25,"Woman (Girl, if child)",White,No,No
+C01774,1986-10-10,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01775,2004-04-23,Non-Binary,White,No,Yes
+C01776,1976-02-03,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01777,1973-05-05,"Man (Boy, if child)",Asian or Asian American,No,No
+C01778,1995-07-23,"Man (Boy, if child)",White,No,No
+C01779,1988-11-05,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01780,1964-12-13,"Man (Boy, if child)",White,No,Yes
+C01781,1969-06-12,"Woman (Girl, if child)",Multi-Racial,Yes,No
+C01782,2019-02-03,"Woman (Girl, if child)",Multi-Racial,No,No
+C01783,1982-01-10,"Woman (Girl, if child)",White,No,Yes
+C01784,1966-08-12,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01785,2006-05-04,"Man (Boy, if child)",Multi-Racial,No,No
+C01786,1982-03-03,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01787,2000-03-14,"Man (Boy, if child)",White,No,No
+C01788,1973-08-18,"Woman (Girl, if child)",Multi-Racial,No,No
+C01789,1975-09-17,"Man (Boy, if child)",White,No,Yes
+C01790,1997-07-04,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01791,1982-01-03,"Man (Boy, if child)","Black, African American, or African",No,No
+C01792,1970-06-18,"Man (Boy, if child)",White,No,No
+C01793,1999-02-20,"Woman (Girl, if child)",White,No,Yes
+C01794,1962-10-26,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01795,2011-06-28,"Man (Boy, if child)","Black, African American, or African",No,No
+C01796,1984-07-01,"Man (Boy, if child)",Multi-Racial,Yes,Client doesn't know
+C01797,2017-05-14,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,No
+C01798,2008-07-25,"Man (Boy, if child)",Multi-Racial,No,No
+C01799,1959-02-24,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01800,2010-09-08,"Woman (Girl, if child)","Black, African American, or African",No,Client doesn't know
+C01801,2016-10-17,"Man (Boy, if child)","Black, African American, or African",No,Client doesn't know
+C01802,1973-03-22,"Woman (Girl, if child)",White,Yes,No
+C01803,1990-07-06,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01804,2010-03-09,"Man (Boy, if child)",White,No,Yes
+C01805,1964-05-09,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",Yes,No
+C01806,1967-08-05,"Woman (Girl, if child)",White,No,No
+C01807,1972-02-06,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01808,1978-07-09,"Woman (Girl, if child)",Multi-Racial,Data not collected,No
+C01809,2000-07-10,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01810,1990-08-26,"Woman (Girl, if child)",Asian or Asian American,No,No
+C01811,1964-02-12,"Man (Boy, if child)","Black, African American, or African",Data not collected,Yes
+C01812,1974-05-08,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01813,2026-12-21,Non-Binary,White,No,Yes
+C01814,1991-08-20,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01815,1987-10-07,"Woman (Girl, if child)",White,No,Yes
+C01816,1987-08-04,"Man (Boy, if child)",Multi-Racial,No,Client doesn't know
+C01817,1991-03-10,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C01818,1993-01-13,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01819,1974-06-27,Non-Binary,Multi-Racial,Yes,No
+C01820,1995-10-13,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01821,1989-06-15,"Man (Boy, if child)","Black, African American, or African",No,No
+C01822,1979-06-14,"Woman (Girl, if child)",White,No,Yes
+C01823,2007-11-20,"Woman (Girl, if child)",Multi-Racial,No,No
+C01824,1985-03-10,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01825,1979-06-20,"Man (Boy, if child)",Multi-Racial,No,No
+C01826,2000-12-07,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01827,2012-08-11,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01828,1985-03-13,"Man (Boy, if child)",White,No,Client doesn't know
+C01829,1976-06-10,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01830,1983-12-23,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Client doesn't know
+C01831,1959-11-16,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01832,1994-10-26,Questioning,White,No,No
+C01833,2020-04-11,"Man (Boy, if child)",White,No,No
+C01834,1992-07-09,"Man (Boy, if child)",White,Yes,No
+C01835,1978-07-12,"Woman (Girl, if child)",White,No,Yes
+C01836,1994-02-19,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01837,1970-04-19,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01838,1979-09-06,"Man (Boy, if child)",White,No,No
+C01839,2022-11-25,"Man (Boy, if child)",White,No,No
+C01840,1973-09-01,"Man (Boy, if child)",White,No,Yes
+C01841,1980-12-15,"Man (Boy, if child)",White,No,Yes
+C01842,1980-12-07,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01843,1981-08-26,"Man (Boy, if child)",Multi-Racial,No,No
+C01844,2005-05-27,"Man (Boy, if child)",White,No,Yes
+C01845,2006-12-03,Questioning,"Black, African American, or African",No,Yes
+C01846,2026-07-22,"Woman (Girl, if child)",White,No,No
+C01847,2000-08-05,Non-Binary,White,No,No
+C01848,2006-11-10,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C01849,1979-04-09,"Man (Boy, if child)",White,No,No
+C01850,1990-11-05,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01851,1979-12-14,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01852,1954-07-03,"Man (Boy, if child)","Black, African American, or African",No,No
+C01853,1991-08-20,"Woman (Girl, if child)",White,No,No
+C01854,1987-08-19,"Woman (Girl, if child)",White,No,Yes
+C01855,1986-07-18,"Woman (Girl, if child)",White,No,Yes
+C01856,1985-09-28,"Woman (Girl, if child)",White,No,No
+C01857,1990-12-14,"Man (Boy, if child)","Black, African American, or African",No,No
+C01858,1953-09-02,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01859,1993-06-23,"Man (Boy, if child)",White,No,No
+C01860,1980-09-20,"Man (Boy, if child)",White,No,No
+C01861,2005-11-03,"Man (Boy, if child)",Multi-Racial,No,No
+C01862,2000-02-25,"Man (Boy, if child)",White,No,Yes
+C01863,1997-04-22,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",Data not collected,Yes
+C01864,1966-11-12,"Man (Boy, if child)",White,No,No
+C01865,2016-03-21,"Man (Boy, if child)",Asian or Asian American,Yes,No
+C01866,1994-10-02,"Man (Boy, if child)","Black, African American, or African",No,No
+C01867,1973-10-21,"Woman (Girl, if child)",White,No,Yes
+C01868,1995-11-21,"Man (Boy, if child)",White,No,Yes
+C01869,1996-07-25,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01870,1997-06-26,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01871,1977-07-04,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01872,1966-01-04,"Woman (Girl, if child)",White,No,No
+C01873,1998-05-08,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01874,1989-09-24,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01875,2001-09-18,"Woman (Girl, if child)",Multi-Racial,No,No
+C01876,1987-10-23,"Man (Boy, if child)",White,No,No
+C01877,1987-10-08,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01878,1978-08-12,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01879,1999-07-15,"Man (Boy, if child)",White,No,Yes
+C01880,1980-11-19,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01881,2002-12-17,"Woman (Girl, if child)","Black, African American, or African",No,Client doesn't know
+C01882,1973-03-12,"Man (Boy, if child)",White,No,
+C01883,1996-01-16,"Man (Boy, if child)",White,No,
+C01884,1973-02-10,"Woman (Girl, if child)",White,Yes,No
+C01885,1998-07-03,"Woman (Girl, if child)","Black, African American, or African",Data not collected,Yes
+C01886,1962-02-27,"Man (Boy, if child)",Multi-Racial,No,No
+C01887,1995-12-05,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01888,2012-06-10,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C01889,1986-06-15,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01890,1988-04-17,"Man (Boy, if child)",White,No,Client doesn't know
+C01891,1982-08-12,"Man (Boy, if child)",Multi-Racial,No,No
+C01892,1969-08-04,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01893,1982-08-24,Transgender,"American Indian, Alaska Native, or Indigenous",No,No
+C01894,1993-12-15,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01895,2008-06-03,"Woman (Girl, if child)",White,No,No
+C01896,2007-05-02,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01897,1985-12-04,"Woman (Girl, if child)","Black, African American, or African",Yes,No
+C01898,1962-01-28,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01899,1977-06-21,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01900,1979-02-22,"Man (Boy, if child)",Multi-Racial,No,No
+C01901,1990-03-24,"Man (Boy, if child)","Black, African American, or African",No,No
+C01902,1961-04-17,"Man (Boy, if child)",White,No,Yes
+C01903,1980-03-18,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01904,1993-03-11,Questioning,White,No,No
+C01905,1978-09-14,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01906,1988-08-08,"Woman (Girl, if child)","Black, African American, or African",Yes,Yes
+C01907,1974-07-21,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01908,1986-03-06,"Woman (Girl, if child)",White,No,No
+C01909,1979-11-22,"Man (Boy, if child)",White,No,No
+C01910,1973-07-13,"Man (Boy, if child)","Black, African American, or African",No,No
+C01911,1996-01-24,"Man (Boy, if child)",White,No,No
+C01912,1981-10-07,"Man (Boy, if child)",Multi-Racial,No,No
+C01913,1996-08-19,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01914,1986-07-13,"Woman (Girl, if child)",Multi-Racial,Yes,No
+C01915,1970-01-23,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01916,1986-04-07,"Man (Boy, if child)",White,Data not collected,Yes
+C01917,1998-05-25,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,Client doesn't know
+C01918,1999-12-26,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01919,1983-02-19,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01920,2012-02-26,"Man (Boy, if child)",Multi-Racial,No,No
+C01921,2004-09-06,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C01922,2006-06-11,"Woman (Girl, if child)","Black, African American, or African",Data not collected,Yes
+C01923,2005-04-15,"Woman (Girl, if child)",Multi-Racial,No,No
+C01924,1981-02-09,"Man (Boy, if child)",White,No,No
+C01925,1975-11-28,"Man (Boy, if child)",White,Data not collected,Yes
+C01926,1998-08-17,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01927,1979-11-11,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,No
+C01928,1988-10-13,"Man (Boy, if child)",White,No,No
+C01929,1985-10-13,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01930,1990-10-04,"Woman (Girl, if child)",White,No,Yes
+C01931,2010-06-12,"Man (Boy, if child)",White,No,No
+C01932,1991-08-20,"Man (Boy, if child)",Multi-Racial,No,Yes
+C01933,2002-03-27,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01934,1988-11-23,"Woman (Girl, if child)",Multi-Racial,No,No
+C01935,2023-05-20,"Man (Boy, if child)",Multi-Racial,No,No
+C01936,1988-10-03,"Man (Boy, if child)","Black, African American, or African",No,No
+C01937,1972-11-05,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01938,1996-06-04,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01939,1997-04-10,"Man (Boy, if child)",White,No,No
+C01940,1975-02-06,"Woman (Girl, if child)",White,No,No
+C01941,1993-06-23,"Man (Boy, if child)","Black, African American, or African",No,No
+C01942,1998-03-17,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01943,1965-07-14,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01944,2009-10-05,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01945,1989-10-13,"Man (Boy, if child)",White,No,No
+C01946,1985-07-06,"Man (Boy, if child)",Multi-Racial,No,No
+C01947,2002-08-21,"Man (Boy, if child)","Black, African American, or African",No,No
+C01948,1986-09-23,"Woman (Girl, if child)",White,No,No
+C01949,1989-11-06,"Man (Boy, if child)",White,No,No
+C01950,2001-09-06,"Man (Boy, if child)",White,No,Yes
+C01951,1981-08-10,"Man (Boy, if child)",White,No,No
+C01952,2013-03-06,"Woman (Girl, if child)",White,No,No
+C01953,1967-06-27,"Woman (Girl, if child)","Black, African American, or African",Yes,Yes
+C01954,1999-08-20,"Woman (Girl, if child)",White,No,No
+C01955,2018-01-28,"Man (Boy, if child)",White,No,Yes
+C01956,1999-06-01,"Man (Boy, if child)",White,No,Yes
+C01957,1981-08-05,"Man (Boy, if child)",Asian or Asian American,No,No
+C01958,1987-04-27,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01959,1999-07-18,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",Yes,No
+C01960,1962-09-21,"Woman (Girl, if child)",Multi-Racial,No,
+C01961,2004-08-14,"Woman (Girl, if child)",White,No,Yes
+C01962,1987-11-16,"Man (Boy, if child)","Black, African American, or African",No,No
+C01963,1975-07-23,"Man (Boy, if child)","Black, African American, or African",Yes,Yes
+C01964,2004-08-16,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01965,1975-03-03,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01966,1971-10-01,"Woman (Girl, if child)",White,No,No
+C01967,1972-04-10,"Man (Boy, if child)",White,No,No
+C01968,1969-01-09,"Man (Boy, if child)",White,No,Yes
+C01969,2015-04-18,"Man (Boy, if child)",White,No,No
+C01970,1981-05-06,"Woman (Girl, if child)",White,No,Yes
+C01971,1994-08-19,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01972,1978-12-25,"Woman (Girl, if child)",Asian or Asian American,Yes,No
+C01973,1984-08-18,"Woman (Girl, if child)",White,No,Yes
+C01974,1967-09-04,"Woman (Girl, if child)",White,No,No
+C01975,1975-10-04,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01976,2012-05-25,"Woman (Girl, if child)",White,No,No
+C01977,1998-09-27,"Man (Boy, if child)","Black, African American, or African",No,No
+C01978,1965-06-18,"Woman (Girl, if child)",White,No,Yes
+C01979,2003-01-25,"Man (Boy, if child)",Asian or Asian American,No,No
+C01980,1979-12-15,"Man (Boy, if child)",White,No,Yes
+C01981,1971-09-07,"Man (Boy, if child)",White,No,No
+C01982,1998-07-04,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01983,1997-12-27,"Woman (Girl, if child)",White,No,Yes
+C01984,1968-11-25,"Woman (Girl, if child)","Black, African American, or African",No,No
+C01985,1953-04-10,"Man (Boy, if child)",Asian or Asian American,No,No
+C01986,1990-01-15,Transgender,White,No,No
+C01987,1992-05-12,"Man (Boy, if child)",White,No,No
+C01988,2010-02-15,"Man (Boy, if child)","Black, African American, or African",Yes,Yes
+C01989,1972-02-25,"Woman (Girl, if child)",White,No,Yes
+C01990,1992-04-07,Questioning,"Black, African American, or African",No,Yes
+C01991,1992-12-19,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C01992,1985-12-12,"Man (Boy, if child)",White,No,Yes
+C01993,1967-12-20,"Man (Boy, if child)","Black, African American, or African",No,No
+C01994,1985-11-14,"Woman (Girl, if child)",White,No,No
+C01995,2002-03-20,"Man (Boy, if child)",White,No,No
+C01996,2002-03-26,"Woman (Girl, if child)",Multi-Racial,No,No
+C01997,1991-04-27,"Man (Boy, if child)",White,No,Yes
+C01998,1977-04-26,"Woman (Girl, if child)",White,No,No
+C01999,1977-01-19,"Woman (Girl, if child)",White,No,No
+C02000,1984-06-18,"Man (Boy, if child)",Asian or Asian American,No,No
+C02001,1984-05-20,"Woman (Girl, if child)",White,No,No
+C02002,2004-09-06,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,
+C02003,1991-06-23,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02004,1979-05-10,"Man (Boy, if child)","Black, African American, or African",No,No
+C02005,2000-10-09,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02006,1974-09-22,"Man (Boy, if child)","Black, African American, or African",No,No
+C02007,1969-02-05,"Man (Boy, if child)",White,No,Yes
+C02008,2020-07-02,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02009,1965-05-28,"Woman (Girl, if child)",White,No,No
+C02010,2019-11-05,"Man (Boy, if child)","Black, African American, or African",Yes,Yes
+C02011,1974-12-28,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02012,1985-03-08,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C02013,1982-03-23,"Man (Boy, if child)","Black, African American, or African",No,No
+C02014,1979-06-27,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02015,1958-04-25,Transgender,White,No,Yes
+C02016,1989-11-13,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02017,1995-08-05,"Man (Boy, if child)",White,No,
+C02018,1981-10-21,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02019,1992-05-21,Transgender,"Black, African American, or African",No,No
+C02020,1996-07-13,"Woman (Girl, if child)",Asian or Asian American,Yes,No
+C02021,2000-08-03,"Man (Boy, if child)","Black, African American, or African",No,No
+C02022,2011-11-26,"Man (Boy, if child)",Multi-Racial,No,No
+C02023,1997-02-13,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02024,1972-09-24,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02025,1994-05-23,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C02026,1969-06-15,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02027,1993-08-11,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02028,1973-10-01,"Man (Boy, if child)",White,No,No
+C02029,2001-12-03,"Woman (Girl, if child)",Multi-Racial,No,No
+C02030,1980-12-15,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02031,2001-11-22,"Man (Boy, if child)",White,No,Yes
+C02032,1978-12-12,"Man (Boy, if child)",Multi-Racial,No,No
+C02033,1989-02-26,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02034,1966-09-13,"Woman (Girl, if child)",White,No,Yes
+C02035,1984-04-14,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02036,1998-04-16,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02037,2007-05-11,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",Data not collected,No
+C02038,1981-05-11,"Man (Boy, if child)","Black, African American, or African",No,No
+C02039,2015-09-19,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02040,1985-03-19,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02041,1965-08-26,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02042,2013-06-22,"Man (Boy, if child)",Asian or Asian American,Data not collected,No
+C02043,1963-01-02,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02044,1992-02-21,"Man (Boy, if child)",Asian or Asian American,No,No
+C02045,1998-08-01,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02046,1980-02-28,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02047,1994-03-15,"Woman (Girl, if child)",White,No,No
+C02048,1988-08-01,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02049,2002-07-07,"Man (Boy, if child)",White,No,No
+C02050,2003-12-05,"Woman (Girl, if child)",White,No,Yes
+C02051,2012-11-10,"Woman (Girl, if child)",Asian or Asian American,No,No
+C02052,1994-03-28,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02053,1972-05-03,"Woman (Girl, if child)",White,No,Yes
+C02054,1983-11-12,"Man (Boy, if child)",Multi-Racial,No,No
+C02055,2000-05-03,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02056,1971-06-22,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02057,2006-11-06,"Woman (Girl, if child)",White,No,Yes
+C02058,1979-01-13,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02059,1970-11-10,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02060,1977-12-23,"Woman (Girl, if child)",Multi-Racial,No,Client doesn't know
+C02061,2001-04-14,"Man (Boy, if child)","Black, African American, or African",No,No
+C02062,1970-11-03,"Man (Boy, if child)",White,No,No
+C02063,1970-12-04,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02064,2001-01-07,"Man (Boy, if child)",White,No,Yes
+C02065,1972-08-03,"Woman (Girl, if child)",White,No,No
+C02066,1971-03-19,"Man (Boy, if child)",White,No,No
+C02067,1981-04-17,"Woman (Girl, if child)",White,No,Yes
+C02068,1992-11-15,"Woman (Girl, if child)",Multi-Racial,No,No
+C02069,1999-01-01,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02070,1993-12-11,"Woman (Girl, if child)",White,No,No
+C02071,2007-02-28,"Man (Boy, if child)","Black, African American, or African",No,No
+C02072,1988-07-23,"Man (Boy, if child)",White,No,No
+C02073,2021-03-16,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C02074,2012-02-08,"Man (Boy, if child)",Multi-Racial,Yes,No
+C02075,2009-07-03,"Man (Boy, if child)","Black, African American, or African",No,No
+C02076,1985-12-26,"Woman (Girl, if child)",White,No,No
+C02077,1993-02-04,"Man (Boy, if child)","Black, African American, or African",No,No
+C02078,1979-06-12,"Woman (Girl, if child)","Black, African American, or African",Yes,No
+C02079,1994-05-05,"Woman (Girl, if child)",White,No,Client doesn't know
+C02080,2000-07-25,"Woman (Girl, if child)",White,No,Yes
+C02081,2000-03-21,"Woman (Girl, if child)","Black, African American, or African",No,Client doesn't know
+C02082,1994-11-05,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C02083,1980-02-17,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,No,No
+C02084,2015-10-01,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02085,2008-10-21,"Man (Boy, if child)",White,No,No
+C02086,1990-03-15,"Woman (Girl, if child)",Asian or Asian American,No,No
+C02087,1990-06-24,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02088,1995-04-21,"Man (Boy, if child)",White,No,No
+C02089,1988-12-05,"Woman (Girl, if child)","Black, African American, or African",Yes,Client doesn't know
+C02090,2012-07-20,"Woman (Girl, if child)",Multi-Racial,No,
+C02091,1973-11-15,"Man (Boy, if child)",White,No,No
+C02092,1984-04-03,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02093,1986-02-05,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",Data not collected,Yes
+C02094,1992-02-19,"Woman (Girl, if child)",Multi-Racial,Yes,Client doesn't know
+C02095,1989-12-13,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C02096,1986-06-14,"Woman (Girl, if child)","Black, African American, or African",Yes,No
+C02097,1977-06-26,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02098,1975-03-08,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02099,2005-05-21,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02100,1987-02-08,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02101,2003-09-20,"Woman (Girl, if child)",Multi-Racial,Data not collected,No
+C02102,1979-10-24,"Woman (Girl, if child)",White,No,No
+C02103,1965-10-10,"Man (Boy, if child)",White,No,No
+C02104,1994-12-01,"Man (Boy, if child)",Multi-Racial,No,No
+C02105,1985-11-10,"Man (Boy, if child)",White,No,No
+C02106,1990-04-17,"Woman (Girl, if child)",White,No,No
+C02107,1995-10-17,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02108,1989-04-24,"Woman (Girl, if child)",White,No,No
+C02109,1985-07-10,"Woman (Girl, if child)","Black, African American, or African",No,Client doesn't know
+C02110,2005-11-02,"Woman (Girl, if child)",White,No,Yes
+C02111,1960-04-16,"Woman (Girl, if child)",White,No,Yes
+C02112,1984-07-04,"Man (Boy, if child)","Black, African American, or African",No,No
+C02113,1983-04-16,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02114,1978-11-20,"Man (Boy, if child)",White,No,Yes
+C02115,1971-02-17,Questioning,Multi-Racial,No,Yes
+C02116,1961-01-12,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02117,1997-06-05,"Woman (Girl, if child)",Multi-Racial,No,Client doesn't know
+C02118,1989-07-28,Questioning,White,No,No
+C02119,1990-10-14,"Man (Boy, if child)",White,No,No
+C02120,2005-06-18,"Man (Boy, if child)",Multi-Racial,No,No
+C02121,1976-11-06,"Woman (Girl, if child)","Black, African American, or African",No,
+C02122,2001-08-25,"Man (Boy, if child)",White,No,No
+C02123,1980-02-01,"Woman (Girl, if child)",White,No,No
+C02124,2004-10-03,"Woman (Girl, if child)",White,No,No
+C02125,1992-01-09,"Woman (Girl, if child)",White,No,No
+C02126,1988-04-02,"Man (Boy, if child)",White,No,Yes
+C02127,1970-01-26,"Man (Boy, if child)","Black, African American, or African",No,No
+C02128,1982-07-17,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02129,2005-05-21,"Man (Boy, if child)","Black, African American, or African",No,
+C02130,1986-12-17,"Woman (Girl, if child)",White,No,Yes
+C02131,1970-07-14,"Man (Boy, if child)",White,No,Yes
+C02132,2010-12-13,"Man (Boy, if child)","Black, African American, or African",No,No
+C02133,1989-02-21,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C02134,1974-09-18,Transgender,White,No,Yes
+C02135,1976-10-05,Transgender,"American Indian, Alaska Native, or Indigenous",No,Yes
+C02136,1977-05-03,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02137,1994-05-03,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02138,1986-09-07,"Man (Boy, if child)","Black, African American, or African",No,No
+C02139,1991-03-18,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02140,1999-06-13,"Woman (Girl, if child)",White,No,No
+C02141,1986-10-21,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C02142,1981-11-22,"Man (Boy, if child)",Asian or Asian American,No,No
+C02143,1994-11-03,"Man (Boy, if child)",White,No,Yes
+C02144,1983-05-23,"Woman (Girl, if child)",Multi-Racial,Yes,No
+C02145,1989-07-24,"Man (Boy, if child)","Black, African American, or African",No,No
+C02146,2011-04-02,"Woman (Girl, if child)",Multi-Racial,Yes,No
+C02147,2010-04-03,"Woman (Girl, if child)",White,No,No
+C02148,1982-07-04,"Woman (Girl, if child)",Multi-Racial,No,No
+C02149,1960-08-20,"Man (Boy, if child)",White,No,No
+C02150,1976-10-02,"Man (Boy, if child)","Black, African American, or African",No,No
+C02151,1982-05-22,"Woman (Girl, if child)",White,No,Yes
+C02152,1979-12-22,"Man (Boy, if child)","Black, African American, or African",No,No
+C02153,1995-12-06,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02154,1975-02-01,"Woman (Girl, if child)",White,No,No
+C02155,2001-12-05,"Woman (Girl, if child)",Multi-Racial,No,No
+C02156,1986-12-01,"Man (Boy, if child)",White,No,Yes
+C02157,1992-03-16,"Woman (Girl, if child)",Multi-Racial,No,No
+C02158,1995-06-17,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02159,1993-09-26,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02160,1981-12-09,"Man (Boy, if child)",Multi-Racial,No,No
+C02161,2001-03-12,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02162,1983-03-24,"Man (Boy, if child)",White,No,No
+C02163,1965-05-24,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02164,1986-02-25,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C02165,1977-01-11,"Woman (Girl, if child)",White,Yes,No
+C02166,1993-07-09,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02167,1995-09-03,"Woman (Girl, if child)",Multi-Racial,No,No
+C02168,1996-05-23,"Man (Boy, if child)",Multi-Racial,Yes,No
+C02169,1992-10-21,"Man (Boy, if child)",Asian or Asian American,No,No
+C02170,2003-02-16,"Man (Boy, if child)",White,No,No
+C02171,1994-08-17,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C02172,2005-06-02,"Man (Boy, if child)","Black, African American, or African",Data not collected,Yes
+C02173,1976-08-28,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02174,1986-10-06,"Man (Boy, if child)",White,No,Yes
+C02175,1999-06-06,Non-Binary,"American Indian, Alaska Native, or Indigenous",No,Client doesn't know
+C02176,1990-05-25,"Woman (Girl, if child)",Multi-Racial,No,No
+C02177,1982-02-19,"Man (Boy, if child)",White,No,No
+C02178,1959-11-24,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02179,2013-02-08,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C02180,1963-12-17,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02181,1984-01-02,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02182,1989-01-08,Non-Binary,"Black, African American, or African",No,Client doesn't know
+C02183,1989-01-16,"Woman (Girl, if child)",Multi-Racial,No,
+C02184,1994-06-13,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02185,1990-03-06,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02186,1977-01-18,"Man (Boy, if child)",White,No,No
+C02187,1969-12-24,"Woman (Girl, if child)",White,Yes,No
+C02188,1980-11-14,"Woman (Girl, if child)",White,No,Yes
+C02189,2017-04-11,"Man (Boy, if child)",White,No,Yes
+C02190,2018-04-14,"Man (Boy, if child)",White,No,Yes
+C02191,1971-12-11,"Man (Boy, if child)","Black, African American, or African",No,No
+C02192,1981-05-27,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02193,1971-02-19,"Man (Boy, if child)","Black, African American, or African",No,No
+C02194,1968-06-04,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02195,1991-09-22,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02196,2009-01-06,"Man (Boy, if child)",White,No,Yes
+C02197,2003-04-26,"Man (Boy, if child)",White,No,No
+C02198,1992-09-02,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02199,1983-07-03,"Man (Boy, if child)","Black, African American, or African",No,No
+C02200,2009-08-28,Non-Binary,Multi-Racial,No,No
+C02201,1997-05-25,"Man (Boy, if child)","Black, African American, or African",No,No
+C02202,2004-05-11,"Man (Boy, if child)",Asian or Asian American,No,No
+C02203,2003-02-18,Non-Binary,White,No,Yes
+C02204,1987-08-01,"Man (Boy, if child)","Black, African American, or African",No,No
+C02205,1973-06-07,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02206,1942-05-19,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02207,1995-05-24,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02208,1973-10-08,Questioning,White,No,No
+C02209,1990-08-12,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02210,1996-10-16,"Man (Boy, if child)","Black, African American, or African",No,No
+C02211,1988-04-24,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02212,2007-09-25,"Man (Boy, if child)",White,No,No
+C02213,1995-04-05,"Man (Boy, if child)","Black, African American, or African",No,No
+C02214,2002-01-14,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02215,2011-01-08,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C02216,1982-09-12,"Woman (Girl, if child)",White,No,No
+C02217,1997-11-27,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02218,1998-12-01,Questioning,White,Yes,Yes
+C02219,1982-06-01,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C02220,1972-11-13,"Man (Boy, if child)",Multi-Racial,No,No
+C02221,1967-12-24,Non-Binary,White,No,No
+C02222,2008-05-04,"Woman (Girl, if child)",Multi-Racial,No,No
+C02223,1995-04-17,"Man (Boy, if child)","Black, African American, or African",No,No
+C02224,1986-04-14,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02225,1994-08-02,"Man (Boy, if child)",White,No,Yes
+C02226,2011-03-23,"Man (Boy, if child)","Black, African American, or African",No,No
+C02227,1980-05-03,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02228,2008-01-08,"Man (Boy, if child)",Multi-Racial,No,No
+C02229,1984-09-14,"Man (Boy, if child)","Black, African American, or African",No,No
+C02230,2010-12-12,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02231,1960-08-24,"Man (Boy, if child)","Black, African American, or African",Yes,Yes
+C02232,1979-02-19,"Woman (Girl, if child)",Multi-Racial,Yes,No
+C02233,2000-02-17,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02234,1990-03-21,"Woman (Girl, if child)",White,No,No
+C02235,2018-07-03,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02236,2001-10-19,"Woman (Girl, if child)","Black, African American, or African",No,Client doesn't know
+C02237,2004-01-14,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02238,1963-11-05,"Man (Boy, if child)",Asian or Asian American,Data not collected,No
+C02239,1999-04-10,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02240,1992-05-28,"Man (Boy, if child)","Black, African American, or African",No,Client doesn't know
+C02241,2026-06-26,"Woman (Girl, if child)",White,No,Yes
+C02242,1967-07-23,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C02243,1985-12-11,"Woman (Girl, if child)",White,No,No
+C02244,1990-06-15,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C02245,1983-05-08,"Man (Boy, if child)","Black, African American, or African",Data not collected,Yes
+C02246,2026-02-07,"Man (Boy, if child)",White,No,No
+C02247,2000-03-25,"Man (Boy, if child)",White,No,Yes
+C02248,1985-10-04,"Woman (Girl, if child)",Multi-Racial,No,No
+C02249,1971-03-04,"Man (Boy, if child)","Black, African American, or African",No,No
+C02250,1987-03-15,"Man (Boy, if child)",Multi-Racial,No,No
+C02251,1981-08-11,"Man (Boy, if child)",Multi-Racial,Yes,No
+C02252,1989-07-04,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C02253,2012-09-12,"Man (Boy, if child)",Multi-Racial,No,No
+C02254,1959-04-15,"Man (Boy, if child)",White,No,Yes
+C02255,1988-05-15,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02256,1996-05-28,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02257,2002-02-03,"Man (Boy, if child)",Asian or Asian American,No,No
+C02258,1996-03-26,"Woman (Girl, if child)",White,No,No
+C02259,1997-11-10,"Woman (Girl, if child)",White,No,No
+C02260,2002-12-23,"Woman (Girl, if child)","Black, African American, or African",No,Client doesn't know
+C02261,2006-10-02,"Woman (Girl, if child)",Multi-Racial,No,No
+C02262,1964-04-27,Transgender,White,No,Yes
+C02263,2019-06-05,"Man (Boy, if child)",White,No,No
+C02264,1979-02-23,"Man (Boy, if child)",White,No,Yes
+C02265,1981-04-12,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",Yes,No
+C02266,1966-07-17,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02267,1987-01-22,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02268,1979-05-09,"Man (Boy, if child)",White,No,Yes
+C02269,2011-03-01,"Woman (Girl, if child)",White,No,No
+C02270,1983-07-28,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02271,1978-08-18,"Man (Boy, if child)",White,No,No
+C02272,1994-12-18,"Woman (Girl, if child)","Black, African American, or African",Yes,No
+C02273,1999-04-04,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02274,1975-08-04,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02275,1986-03-04,"Man (Boy, if child)",White,No,No
+C02276,1981-01-02,"Woman (Girl, if child)",White,No,No
+C02277,1971-04-05,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C02278,1996-04-27,"Man (Boy, if child)",Multi-Racial,No,No
+C02279,2006-07-12,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02280,2005-11-21,"Man (Boy, if child)",White,No,Yes
+C02281,2002-11-03,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02282,1957-10-19,"Woman (Girl, if child)","Black, African American, or African",Yes,No
+C02283,1993-05-27,"Man (Boy, if child)","Black, African American, or African",No,No
+C02284,1974-02-01,"Man (Boy, if child)","Black, African American, or African",No,No
+C02285,1997-02-07,"Man (Boy, if child)","Black, African American, or African",No,Client doesn't know
+C02286,2016-11-15,"Woman (Girl, if child)",Multi-Racial,Yes,No
+C02287,1982-03-03,"Man (Boy, if child)",White,No,No
+C02288,1995-06-04,"Woman (Girl, if child)",Multi-Racial,Yes,No
+C02289,1988-01-15,"Man (Boy, if child)",Asian or Asian American,No,No
+C02290,2000-01-06,"Woman (Girl, if child)",White,No,No
+C02291,1983-10-14,"Man (Boy, if child)",White,No,No
+C02292,1984-12-13,"Man (Boy, if child)","Black, African American, or African",No,No
+C02293,1974-08-01,"Man (Boy, if child)",White,No,No
+C02294,1991-07-22,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02295,1993-07-06,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02296,1987-06-07,"Woman (Girl, if child)",Asian or Asian American,Yes,No
+C02297,1979-03-09,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02298,1975-05-15,"Man (Boy, if child)",White,No,Yes
+C02299,1953-03-02,"Man (Boy, if child)",White,Yes,No
+C02300,1976-10-20,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02301,1968-10-08,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02302,1997-11-10,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C02303,1986-08-14,"Man (Boy, if child)",White,No,No
+C02304,1978-09-16,"Man (Boy, if child)",Multi-Racial,No,No
+C02305,1958-01-03,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02306,1996-05-13,Questioning,"Black, African American, or African",No,Yes
+C02307,1972-03-14,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02308,1964-04-21,"Woman (Girl, if child)",White,No,Client doesn't know
+C02309,1988-09-08,"Woman (Girl, if child)",White,No,No
+C02310,1997-11-26,"Woman (Girl, if child)",White,No,No
+C02311,1961-09-26,Questioning,"Black, African American, or African",No,No
+C02312,1982-01-13,"Woman (Girl, if child)",Asian or Asian American,No,No
+C02313,2006-12-12,Transgender,"Black, African American, or African",No,Yes
+C02314,2025-08-18,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02315,2003-08-12,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C02316,2001-10-17,"Man (Boy, if child)",White,No,Yes
+C02317,1985-06-13,"Man (Boy, if child)",White,No,Yes
+C02318,1989-05-06,"Man (Boy, if child)",Asian or Asian American,No,No
+C02319,1997-01-11,"Woman (Girl, if child)",Asian or Asian American,No,No
+C02320,1986-10-08,Questioning,White,No,No
+C02321,1977-01-26,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C02322,1977-05-02,"Man (Boy, if child)",Asian or Asian American,No,Yes
+C02323,2003-08-17,"Woman (Girl, if child)",White,No,No
+C02324,1985-06-25,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02325,1968-10-08,"Man (Boy, if child)",White,No,Yes
+C02326,2000-03-04,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C02327,1987-04-22,"Man (Boy, if child)",White,No,Yes
+C02328,2024-04-09,"Man (Boy, if child)","Black, African American, or African",No,No
+C02329,1985-09-27,"Man (Boy, if child)",White,No,No
+C02330,1992-12-02,"Man (Boy, if child)",Multi-Racial,No,No
+C02331,1993-04-19,"Woman (Girl, if child)",White,No,Yes
+C02332,1998-07-12,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02333,1985-03-06,"Man (Boy, if child)",Multi-Racial,No,No
+C02334,1978-04-19,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02335,1980-06-26,"Woman (Girl, if child)",White,No,No
+C02336,1994-12-23,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02337,1981-06-19,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02338,2013-01-23,"Woman (Girl, if child)",White,No,Yes
+C02339,1984-12-12,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02340,1981-10-19,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C02341,1966-03-19,"Man (Boy, if child)",White,No,No
+C02342,1981-04-27,"Woman (Girl, if child)",Multi-Racial,No,
+C02343,1986-08-18,"Woman (Girl, if child)",White,No,Yes
+C02344,1975-05-06,"Man (Boy, if child)","Black, African American, or African",No,No
+C02345,2000-08-02,"Woman (Girl, if child)","Black, African American, or African",Yes,No
+C02346,2003-02-02,Questioning,"Black, African American, or African",No,No
+C02347,2007-04-20,"Woman (Girl, if child)",White,No,No
+C02348,1991-04-01,"Man (Boy, if child)",White,No,Yes
+C02349,1979-09-16,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02350,2004-01-11,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02351,2005-10-07,"Man (Boy, if child)",White,No,Yes
+C02352,2000-03-11,"Man (Boy, if child)",White,No,No
+C02353,2012-12-06,"Woman (Girl, if child)",Multi-Racial,No,No
+C02354,1997-06-02,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C02355,1989-01-05,"Woman (Girl, if child)",White,No,Yes
+C02356,1989-10-23,"Man (Boy, if child)",White,No,No
+C02357,2005-03-25,"Man (Boy, if child)","Black, African American, or African",No,No
+C02358,1984-02-28,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C02359,1983-09-28,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02360,1994-06-03,"Woman (Girl, if child)",White,No,Yes
+C02361,1981-06-23,"Man (Boy, if child)",White,No,No
+C02362,2011-11-13,"Man (Boy, if child)",White,No,No
+C02363,1982-10-04,"Man (Boy, if child)",White,No,No
+C02364,1965-06-10,"Man (Boy, if child)","Black, African American, or African",No,No
+C02365,1963-06-05,"Woman (Girl, if child)",Multi-Racial,Yes,Yes
+C02366,1980-03-24,"Man (Boy, if child)",Multi-Racial,No,No
+C02367,1976-07-26,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02368,1995-11-16,Questioning,"American Indian, Alaska Native, or Indigenous",Data not collected,Client doesn't know
+C02369,1998-11-11,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,No,No
+C02370,1984-03-23,"Man (Boy, if child)",White,No,Yes
+C02371,2012-09-23,"Man (Boy, if child)",White,No,Yes
+C02372,2002-10-26,"Man (Boy, if child)",Asian or Asian American,No,No
+C02373,1997-06-08,"Woman (Girl, if child)",White,No,Yes
+C02374,1972-11-19,Questioning,White,No,Yes
+C02375,1991-03-13,"Woman (Girl, if child)",White,No,Yes
+C02376,1989-05-24,"Man (Boy, if child)",White,No,No
+C02377,2005-12-10,"Woman (Girl, if child)",White,No,Yes
+C02378,1961-03-06,Questioning,White,No,No
+C02379,1981-12-01,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C02380,1987-12-19,"Man (Boy, if child)",White,No,No
+C02381,1986-07-28,"Man (Boy, if child)","Black, African American, or African",No,No
+C02382,2003-10-02,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02383,1991-03-20,"Man (Boy, if child)",White,No,No
+C02384,1981-06-26,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02385,2026-10-08,"Woman (Girl, if child)",Multi-Racial,No,No
+C02386,2002-11-19,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C02387,2004-02-16,"Woman (Girl, if child)",Multi-Racial,No,No
+C02388,1968-03-11,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02389,1964-12-03,"Man (Boy, if child)","Black, African American, or African",No,No
+C02390,1966-04-12,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02391,2010-06-06,"Woman (Girl, if child)",White,No,No
+C02392,1956-11-03,"Woman (Girl, if child)",Asian or Asian American,No,Yes
+C02393,1995-12-22,"Man (Boy, if child)",White,Data not collected,No
+C02394,1973-11-24,"Woman (Girl, if child)",White,No,No
+C02395,1991-06-15,"Woman (Girl, if child)",White,No,Yes
+C02396,1984-01-09,"Man (Boy, if child)","Black, African American, or African",No,No
+C02397,1970-04-08,"Man (Boy, if child)","Black, African American, or African",No,No
+C02398,1960-12-03,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02399,1982-06-09,"Man (Boy, if child)",Multi-Racial,No,No
+C02400,1962-02-24,"Woman (Girl, if child)",White,No,No
+C02401,1984-01-02,"Man (Boy, if child)","Black, African American, or African",No,No
+C02402,1992-07-15,"Man (Boy, if child)",Asian or Asian American,Yes,Yes
+C02403,2001-12-14,"Woman (Girl, if child)",Asian or Asian American,No,No
+C02404,1972-03-14,Non-Binary,"Black, African American, or African",No,Yes
+C02405,1984-08-13,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C02406,1986-06-18,"Man (Boy, if child)","Black, African American, or African",No,No
+C02407,1962-07-04,"Woman (Girl, if child)",Multi-Racial,No,No
+C02408,1971-08-26,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C02409,1984-10-21,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02410,1991-11-08,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02411,1961-03-15,"Woman (Girl, if child)",White,No,Yes
+C02412,2006-02-26,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C02413,1998-01-10,Questioning,White,No,No
+C02414,2002-01-11,"Man (Boy, if child)",White,No,No
+C02415,2013-05-04,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C02416,1976-02-11,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02417,1962-03-13,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C02418,2002-03-24,"Man (Boy, if child)",White,No,No
+C02419,1994-02-18,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02420,1974-02-11,"Man (Boy, if child)","Black, African American, or African",No,No
+C02421,1989-10-20,"Woman (Girl, if child)",Multi-Racial,No,No
+C02422,2007-08-23,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C02423,2001-01-14,"Woman (Girl, if child)",White,No,No
+C02424,2005-11-06,Non-Binary,"Black, African American, or African",No,No
+C02425,1987-10-14,"Man (Boy, if child)",White,No,Yes
+C02426,1972-03-02,"Man (Boy, if child)","Black, African American, or African",No,No
+C02427,1966-02-11,Non-Binary,"Black, African American, or African",No,Yes
+C02428,1997-04-07,"Man (Boy, if child)","Black, African American, or African",No,No
+C02429,1975-07-23,"Man (Boy, if child)",White,No,No
+C02430,1979-09-24,"Man (Boy, if child)",White,No,No
+C02431,1990-12-18,"Man (Boy, if child)",White,No,No
+C02432,2000-05-22,"Woman (Girl, if child)",Asian or Asian American,No,No
+C02433,1977-05-10,"Man (Boy, if child)",Multi-Racial,No,No
+C02434,2006-04-04,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02435,2000-01-13,"Woman (Girl, if child)",White,Yes,No
+C02436,1991-10-18,"Man (Boy, if child)","Black, African American, or African",No,No
+C02437,2018-08-05,"Woman (Girl, if child)",Multi-Racial,No,Client doesn't know
+C02438,2006-01-12,"Woman (Girl, if child)",Multi-Racial,No,
+C02439,1969-01-14,"Man (Boy, if child)","Black, African American, or African",No,No
+C02440,1971-02-10,"Man (Boy, if child)",Multi-Racial,No,No
+C02441,1958-11-21,"Woman (Girl, if child)",Multi-Racial,No,No
+C02442,2003-10-16,"Man (Boy, if child)",White,No,No
+C02443,1957-04-04,"Man (Boy, if child)",Asian or Asian American,No,Client doesn't know
+C02444,1976-01-07,"Man (Boy, if child)",White,No,No
+C02445,1966-03-21,"Woman (Girl, if child)",White,No,No
+C02446,2011-05-03,"Man (Boy, if child)","Black, African American, or African",No,No
+C02447,2004-08-28,"Man (Boy, if child)",Asian or Asian American,No,No
+C02448,1988-02-10,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C02449,1988-07-16,"Woman (Girl, if child)",Multi-Racial,No,No
+C02450,1963-08-22,"Man (Boy, if child)",White,No,No
+C02451,1978-05-03,"Man (Boy, if child)","Black, African American, or African",No,No
+C02452,1982-11-18,"Woman (Girl, if child)",White,No,Yes
+C02453,1990-07-06,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,No,No
+C02454,1995-06-13,"Man (Boy, if child)",White,No,No
+C02455,1995-06-06,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02456,2010-08-02,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02457,1997-05-15,"Man (Boy, if child)",Multi-Racial,No,No
+C02458,2003-08-09,"Man (Boy, if child)","Black, African American, or African",No,No
+C02459,1999-04-27,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02460,1995-05-19,"Woman (Girl, if child)",White,No,No
+C02461,2003-01-05,Transgender,Multi-Racial,No,Yes
+C02462,2026-12-22,"Man (Boy, if child)",White,No,No
+C02463,1946-02-03,"Man (Boy, if child)",White,Yes,No
+C02464,1981-11-12,"Woman (Girl, if child)",White,No,No
+C02465,2002-09-14,"Woman (Girl, if child)",White,Data not collected,No
+C02466,1969-10-08,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C02467,1984-09-02,"Woman (Girl, if child)",White,No,No
+C02468,1988-07-27,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02469,2005-09-14,"Man (Boy, if child)",White,No,Yes
+C02470,1997-09-22,"Man (Boy, if child)",White,No,No
+C02471,1987-08-19,"Man (Boy, if child)",Asian or Asian American,No,No
+C02472,1949-04-16,"Woman (Girl, if child)",White,No,Yes
+C02473,2004-05-03,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02474,2011-07-28,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02475,1977-12-02,"Woman (Girl, if child)",Multi-Racial,No,No
+C02476,2008-09-19,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02477,1998-09-26,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C02478,1977-10-22,"Man (Boy, if child)",Asian or Asian American,No,No
+C02479,1967-10-05,"Man (Boy, if child)","Black, African American, or African",No,No
+C02480,1987-02-25,"Woman (Girl, if child)",Multi-Racial,No,No
+C02481,1965-08-06,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02482,2007-03-07,"Man (Boy, if child)","Black, African American, or African",No,No
+C02483,1972-04-05,"Woman (Girl, if child)",Asian or Asian American,No,No
+C02484,1986-01-14,"Woman (Girl, if child)",White,No,Yes
+C02485,1949-02-22,"Man (Boy, if child)","Black, African American, or African",No,No
+C02486,1985-07-07,"Man (Boy, if child)",White,No,No
+C02487,1992-11-05,"Woman (Girl, if child)",White,No,Yes
+C02488,1977-10-09,"Woman (Girl, if child)",White,No,Yes
+C02489,1992-06-24,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C02490,1981-02-03,"Woman (Girl, if child)",White,No,No
+C02491,1991-07-18,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02492,1998-07-18,Non-Binary,White,No,No
+C02493,2003-06-28,"Man (Boy, if child)","Black, African American, or African",No,Client doesn't know
+C02494,1969-05-17,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,Yes
+C02495,1981-08-28,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02496,2013-01-26,"Man (Boy, if child)","Black, African American, or African",No,Client doesn't know
+C02497,1966-12-20,"Man (Boy, if child)",White,No,No
+C02498,1982-10-17,"Woman (Girl, if child)","Black, African American, or African",Yes,No
+C02499,1997-07-04,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02500,1985-07-05,"Man (Boy, if child)",White,No,Client doesn't know
+C02501,1984-03-19,"Man (Boy, if child)",Multi-Racial,Yes,No
+C02502,1970-10-19,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02503,1990-02-04,"Woman (Girl, if child)","Black, African American, or African",No,Client doesn't know
+C02504,1974-10-25,"Man (Boy, if child)",White,No,No
+C02505,1988-02-26,"Woman (Girl, if child)",White,No,No
+C02506,1972-05-28,"Woman (Girl, if child)",White,No,No
+C02507,1985-09-12,"Man (Boy, if child)",Multi-Racial,No,No
+C02508,1961-07-09,"Woman (Girl, if child)",Asian or Asian American,No,No
+C02509,1972-07-21,"Man (Boy, if child)","Black, African American, or African",No,Client doesn't know
+C02510,2004-08-19,"Woman (Girl, if child)",Multi-Racial,No,No
+C02511,1984-10-16,"Woman (Girl, if child)",White,No,No
+C02512,1999-01-06,"Man (Boy, if child)",White,No,No
+C02513,1982-05-13,Non-Binary,White,No,No
+C02514,1974-03-20,"Woman (Girl, if child)",White,Yes,Yes
+C02515,1979-10-22,"Woman (Girl, if child)",Multi-Racial,No,No
+C02516,1991-12-13,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02517,1999-01-13,"Man (Boy, if child)",White,No,No
+C02518,1980-06-23,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02519,1985-04-02,"Woman (Girl, if child)",Multi-Racial,No,No
+C02520,2012-12-16,"Woman (Girl, if child)",White,No,Yes
+C02521,2001-05-12,"Woman (Girl, if child)",White,No,No
+C02522,2003-01-11,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02523,1985-05-10,"Woman (Girl, if child)",Multi-Racial,No,No
+C02524,1969-05-27,"Man (Boy, if child)",Multi-Racial,No,No
+C02525,1986-08-28,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C02526,1969-12-22,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02527,2014-02-28,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,No
+C02528,1998-04-05,"Woman (Girl, if child)",White,Yes,Yes
+C02529,1976-05-24,"Woman (Girl, if child)",Asian or Asian American,No,No
+C02530,1975-08-25,"Man (Boy, if child)",Multi-Racial,No,No
+C02531,2015-06-09,"Man (Boy, if child)","Black, African American, or African",No,No
+C02532,1983-12-14,"Woman (Girl, if child)",White,No,No
+C02533,1998-10-21,"Man (Boy, if child)",White,No,No
+C02534,1991-02-07,"Man (Boy, if child)",Multi-Racial,No,Yes
+C02535,2004-08-07,"Man (Boy, if child)",White,No,No
+C02536,2005-07-24,"Woman (Girl, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02537,2005-08-25,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02538,1973-09-28,"Man (Boy, if child)","Black, African American, or African",No,No
+C02539,1981-06-27,"Man (Boy, if child)","Black, African American, or African",No,No
+C02540,1990-01-17,"Woman (Girl, if child)",White,No,Yes
+C02541,1991-03-03,"Man (Boy, if child)",White,No,No
+C02542,1982-05-23,"Man (Boy, if child)",White,No,Yes
+C02543,1996-09-13,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02544,1995-03-25,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02545,1991-09-19,"Man (Boy, if child)",White,No,Yes
+C02546,1973-01-06,"Man (Boy, if child)","Black, African American, or African",No,No
+C02547,1992-04-27,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C02548,1976-04-27,"Man (Boy, if child)","Black, African American, or African",No,No
+C02549,1995-01-08,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,No
+C02550,1996-01-15,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02551,2001-01-12,"Man (Boy, if child)","Black, African American, or African",No,
+C02552,1979-12-07,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02553,1983-05-12,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02554,2008-08-17,"Man (Boy, if child)",Multi-Racial,No,No
+C02555,1969-07-21,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02556,1996-02-22,"Man (Boy, if child)",Native Hawaiian or Pacific Islander,No,No
+C02557,1974-01-08,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02558,1984-06-16,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02559,1962-10-15,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02560,1965-03-28,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02561,1981-08-19,Non-Binary,"Black, African American, or African",No,Yes
+C02562,1983-09-12,"Man (Boy, if child)",Multi-Racial,No,Client doesn't know
+C02563,1977-06-06,"Woman (Girl, if child)",White,No,No
+C02564,1966-05-24,"Man (Boy, if child)","Black, African American, or African",No,No
+C02565,2015-12-03,"Man (Boy, if child)",Multi-Racial,No,No
+C02566,2022-05-01,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",No,Yes
+C02567,2002-07-02,"Man (Boy, if child)",Multi-Racial,No,No
+C02568,1976-03-28,"Man (Boy, if child)",White,No,Yes
+C02569,2005-10-25,"Woman (Girl, if child)",White,No,Yes
+C02570,1984-04-28,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C02571,1966-04-21,"Man (Boy, if child)",Multi-Racial,No,No
+C02572,2008-04-22,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02573,1980-04-09,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02574,1953-11-14,"Man (Boy, if child)",Multi-Racial,No,No
+C02575,2002-09-01,"Woman (Girl, if child)",White,No,Yes
+C02576,1971-11-01,"Woman (Girl, if child)",White,No,Client doesn't know
+C02577,1963-08-05,"Man (Boy, if child)",Multi-Racial,No,No
+C02578,2011-11-06,"Man (Boy, if child)",White,No,Yes
+C02579,1984-10-26,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02580,1989-01-08,Non-Binary,"Black, African American, or African",Yes,No
+C02581,1980-05-20,"Man (Boy, if child)","Black, African American, or African",No,No
+C02582,2008-05-23,"Man (Boy, if child)",White,No,No
+C02583,1993-12-21,"Man (Boy, if child)","Black, African American, or African",No,No
+C02584,1994-05-14,"Woman (Girl, if child)","Black, African American, or African",No,Client doesn't know
+C02585,1969-07-28,"Man (Boy, if child)","Black, African American, or African",No,Yes
+C02586,1993-06-15,"Man (Boy, if child)","Black, African American, or African",No,No
+C02587,1987-05-07,"Woman (Girl, if child)",Native Hawaiian or Pacific Islander,No,No
+C02588,1987-08-10,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02589,2002-11-17,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02590,2003-10-13,"Woman (Girl, if child)","Black, African American, or African",No,
+C02591,1963-10-04,"Woman (Girl, if child)",Multi-Racial,No,No
+C02592,1982-01-17,"Man (Boy, if child)",Multi-Racial,No,No
+C02593,1990-11-27,"Man (Boy, if child)","Black, African American, or African",No,No
+C02594,1986-06-18,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C02595,1984-11-20,"Man (Boy, if child)","Black, African American, or African",Yes,No
+C02596,1958-10-10,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02597,1985-05-22,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02598,1995-02-16,"Woman (Girl, if child)",White,No,Yes
+C02599,2002-02-11,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C02600,1990-05-21,"Woman (Girl, if child)",White,No,No
+C01516,1997-08-24,Transgender,White,No,No
+C02137,1994-05-03,"Woman (Girl, if child)","Black, African American, or African",No,Yes
+C01363,2005-08-05,"Woman (Girl, if child)",Asian or Asian American,No,No
+C01080,1979-04-26,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01504,1987-12-08,"Man (Boy, if child)","American Indian, Alaska Native, or Indigenous",Data not collected,No
+C00736,1989-04-05,"Woman (Girl, if child)",White,No,No
+C01747,1975-12-27,"Woman (Girl, if child)",Multi-Racial,Yes,No
+C01773,1998-02-25,"Woman (Girl, if child)",White,No,No
+C01534,2001-09-15,Non-Binary,Multi-Racial,No,No
+C01621,2012-03-25,"Woman (Girl, if child)",White,No,Yes
+C00224,1984-03-18,"Man (Boy, if child)",Multi-Racial,No,No
+C02499,1997-07-04,"Man (Boy, if child)",Multi-Racial,No,Yes
+C00277,2004-09-22,"Woman (Girl, if child)",Multi-Racial,No,Yes
+C01303,1965-04-11,"Woman (Girl, if child)",Multi-Racial,Yes,No
+C00197,2005-09-23,"Woman (Girl, if child)",White,Yes,Yes
+C00636,2004-08-11,"Woman (Girl, if child)","Black, African American, or African",No,Client doesn't know
+C02368,1995-11-16,Questioning,"American Indian, Alaska Native, or Indigenous",Data not collected,Client doesn't know
+C01569,1964-03-18,"Man (Boy, if child)",White,No,No
+C01502,1972-01-09,"Man (Boy, if child)",White,No,No
+C02121,1976-11-06,"Woman (Girl, if child)","Black, African American, or African",No,No
+C02162,1983-03-24,"Man (Boy, if child)",White,No,No
+C00114,1978-04-03,"Woman (Girl, if child)",White,No,No
+C02269,2011-03-01,"Woman (Girl, if child)",White,No,No
+C01300,1971-01-06,"Woman (Girl, if child)",White,No,No
+C01384,2004-10-19,"Woman (Girl, if child)",White,No,No

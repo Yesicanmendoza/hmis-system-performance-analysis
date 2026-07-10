@@ -1,0 +1,15 @@
+ProjectName,ProjectTypeDesc,Provider,BedCapacity,ActiveClients,UtilizationRate,UtilizationFlag
+Bridge Housing Partners - Emergency Shelter,Emergency Shelter,Bridge Housing Partners,10,26,260.0,Over Capacity ⚠️
+Bridge Housing Partners - Other Permanent Housing,Other Permanent Housing,Bridge Housing Partners,20,63,315.0,Over Capacity ⚠️
+Sac Community Shelter - Transitional Housing,Transitional Housing,Sac Community Shelter,15,49,326.7,Over Capacity ⚠️
+New Pathways Inc - Emergency Shelter,Emergency Shelter,New Pathways Inc,40,33,82.5,Normal ✅
+New Pathways Inc - Other Permanent Housing,Other Permanent Housing,New Pathways Inc,30,63,210.0,Over Capacity ⚠️
+Valley Veterans Services - Street Outreach,Street Outreach,Valley Veterans Services,25,24,96.0,Normal ✅
+Family Promise Sacramento - Emergency Shelter,Emergency Shelter,Family Promise Sacramento,10,27,270.0,Over Capacity ⚠️
+Sunrise Outreach Team - Transitional Housing,Transitional Housing,Sunrise Outreach Team,30,48,160.0,Over Capacity ⚠️
+Capitol Housing Collaborative - Emergency Shelter,Emergency Shelter,Capitol Housing Collaborative,30,33,110.0,Over Capacity ⚠️
+Capitol Housing Collaborative - Transitional Housing,Transitional Housing,Capitol Housing Collaborative,40,51,127.5,Over Capacity ⚠️
+River City Recovery Homes - Other Permanent Housing,Other Permanent Housing,River City Recovery Homes,30,69,230.0,Over Capacity ⚠️
+River City Recovery Homes - Permanent Supportive Housing,Permanent Supportive Housing,River City Recovery Homes,15,80,533.3,Over Capacity ⚠️
+Second Chance Sacramento - Street Outreach,Street Outreach,Second Chance Sacramento,20,35,175.0,Over Capacity ⚠️
+United Roots Housing - Transitional Housing,Transitional Housing,United Roots Housing,40,39,97.5,Normal ✅
